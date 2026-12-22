@@ -1,0 +1,1805 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Dashboard Layanan Kanker</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#0D6B67}a:hover{color:#094845}
+</style>
+</helmet>
+<div style="min-height: 100vh; background: #FFFFFF; color: #313336; font-family: 'Manrope', sans-serif; font-size: 14px; line-height: 22px">
+
+<header style="background: #FFFFFF; box-shadow: 0 2px 6px rgba(49, 51, 54, 0.08); position: relative; z-index: 20">
+<div style="max-width: 1280px; margin: 0 auto; min-height: 80px; padding: 0 20px; display: flex; align-items: center; gap: 24px; flex-wrap: wrap; box-sizing: border-box">
+<a href="#" aria-label="SATUSEHAT" style="display: flex; align-items: center; flex: none"><img src="/_blob/7892fa6c76f76256a0efc4de624343ac" alt="SATUSEHAT" style="height: 42px; width: auto; display: block"></a>
+<nav aria-label="Menu utama" style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-left: 24px">
+<button type="button" style="display: inline-flex; align-items: center; gap: 6px; height: 44px; padding: 0 12px; font: inherit; font-size: 16px; line-height: 24px; font-weight: 500; color: #616161; background: transparent; border: 0; border-radius: 8px; cursor: pointer">Dashboard <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true" style="stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="m6 9 6 6 6-6"></path></svg></button>
+<button type="button" style="display: inline-flex; align-items: center; gap: 6px; height: 44px; padding: 0 12px; font: inherit; font-size: 16px; line-height: 24px; font-weight: 500; color: #616161; background: transparent; border: 0; border-radius: 8px; cursor: pointer">Dataset <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true" style="stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="m6 9 6 6 6-6"></path></svg></button>
+<button type="button" style="display: inline-flex; align-items: center; gap: 6px; height: 44px; padding: 0 12px; font: inherit; font-size: 16px; line-height: 24px; font-weight: 500; color: #616161; background: transparent; border: 0; border-radius: 8px; cursor: pointer">Bantuan <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true" style="stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="m6 9 6 6 6-6"></path></svg></button>
+</nav>
+<div style="margin-left: auto; display: flex; align-items: center; gap: 12px">
+<button type="button" aria-label="Cari" style="width: 44px; height: 44px; display: grid; place-items: center; padding: 0; color: #616161; background: transparent; border: 0; border-radius: 8px; cursor: pointer"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true" style="stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path></svg></button>
+<a href="#" style="display: inline-flex; align-items: center; height: 46px; padding: 0 20px; font-size: 16px; line-height: 24px; font-weight: 500; color: #00B1A9; background: #FFFFFF; border: 1px solid #00B1A9; border-radius: 8px; text-decoration: none; box-sizing: border-box">Masuk</a>
+<a href="#" style="display: inline-flex; align-items: center; height: 46px; padding: 0 20px; font-size: 16px; line-height: 24px; font-weight: 500; color: #FFFFFF; background: #00B1A9; border: 1px solid #00B1A9; border-radius: 8px; text-decoration: none; box-sizing: border-box">Daftar</a>
+</div>
+</div>
+</header>
+
+<section aria-label="Judul dashboard" style="position: relative; overflow: hidden; background: #BA24D5; color: #FFFFFF">
+<svg viewBox="0 0 1408 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%"><circle cx="150" cy="210" r="190" style="fill: none; stroke: #C94BE0; stroke-width: 34; opacity: 0.55"></circle><rect x="240" y="0" width="80" height="20" style="fill: #A51DC0; opacity: 0.6"></rect><circle cx="1240" cy="185" r="210" style="fill: #D24EEB"></circle><circle cx="1240" cy="185" r="140" style="fill: #A51DC0"></circle><rect x="880" y="155" width="90" height="50" style="fill: #A51DC0"></rect><rect x="1180" y="0" width="120" height="22" style="fill: #A51DC0"></rect></svg>
+<div style="position: relative; max-width: 1280px; margin: 0 auto; min-height: 360px; padding: 0 20px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; gap: 12px">
+<h1 style="margin: 0; font-size: 48px; line-height: 60px; font-weight: 700; color: #FFFFFF">Dashboard Layanan Kanker</h1>
+<div style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 16px; line-height: 24px">
+<span aria-label="Rating 0 dari 5" style="display: inline-flex; gap: 4px"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="fill: rgba(255, 255, 255, 0.55)"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"></path></svg><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="fill: rgba(255, 255, 255, 0.55)"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"></path></svg><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="fill: rgba(255, 255, 255, 0.55)"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"></path></svg><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="fill: rgba(255, 255, 255, 0.55)"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"></path></svg><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="fill: rgba(255, 255, 255, 0.55)"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"></path></svg></span>
+<span aria-hidden="true">•</span>
+<span style="display: inline-flex; align-items: center; gap: 6px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true" style="stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"></path><circle cx="12" cy="12" r="3"></circle></svg>45616 Kali Dilihat</span>
+<span aria-hidden="true">•</span>
+<span style="display: inline-flex; align-items: center; gap: 6px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true" style="stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path><path d="M8 9h8"></path><path d="M8 13h5"></path></svg>0 Kali Komentar</span>
+<span aria-hidden="true">•</span>
+<button type="button" style="display: inline-flex; align-items: center; gap: 8px; height: 32px; padding: 0 12px; font: inherit; font-size: 14px; line-height: 20px; font-weight: 600; color: #BA24D5; background: #FFFFFF; border: 0; border-radius: 6px; cursor: pointer"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true" style="stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M15 14l5-5-5-5"></path><path d="M4 20v-7a4 4 0 0 1 4-4h12"></path></svg>Bagikan | 106 Kali</button>
+</div>
+</div>
+</section>
+
+<main style="max-width: 1280px; margin: 0 auto; padding: 70px 20px 40px; box-sizing: border-box">
+<h2 style="margin: 0; font-size: 30px; line-height: 38px; font-weight: 700; color: #006A65">Dashboard Layanan Kanker</h2>
+<p style="margin: 16px 0 0; font-size: 16px; line-height: 24px; color: #424242">Monitoring epidemiologi, diagnosis, mutu pelayanan, dan luaran klinis kanker nasional</p>
+
+<div aria-label="Dashboard (tampil dalam iframe SATUSEHAT)" style="position: relative; overflow: clip; margin-top: 32px; padding: 24px; background: radial-gradient(circle at 0px 220px, rgba(225, 251, 250, 0.95), rgba(225, 251, 250, 0) 520px), radial-gradient(circle at 100% 1250px, rgba(225, 251, 250, 0.95), rgba(225, 251, 250, 0) 520px), radial-gradient(circle at 0px 2600px, rgba(225, 251, 250, 0.8), rgba(225, 251, 250, 0) 520px), #F1F2F3; border: 1px solid #E4E5E7; border-radius: 12px; box-sizing: border-box">
+<div style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap; padding: 0 0 32px; font-size: 14px; line-height: 21px; color: #313336">
+<span style="display: inline-flex; gap: 8px; align-items: center">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#16B3AC" aria-hidden="true" style="stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path></svg>
+Data kiriman sejak <strong style="font-weight: 700">1 Januari 2024</strong>
+</span>
+<span aria-hidden="true" style="width: 1px; height: 20px; background: #CACCCF"></span>
+<span>Update terakhir <strong style="font-weight: 700">Sabtu, 31 Oktober 2026</strong></span>
+<span style="margin-left: auto; padding: 2px 10px; background: #FFF8D5; color: #855F00; border: 1px solid #FFE58A; border-radius: 999px; font-size: 12px; line-height: 18px; font-weight: 600">Data simulasi · Belum terhubung ke SATUSEHAT</span>
+</div>
+
+<sc-if value="{{notReady}}" hint-placeholder-val="{{ false }}">
+<div role="status" style="padding: 64px 24px; text-align: center; background: #FFFFFF; border: 1px solid #E4E5E7; border-radius: 16px; color: #62686F">{{loadText}}</div>
+</sc-if>
+
+<sc-if value="{{ready}}" hint-placeholder-val="{{ true }}">
+
+<sc-if value="{{ddOpen}}" hint-placeholder-val="{{ false }}"><button type="button" aria-label="Tutup pilihan" onClick="{{closeDd}}" style="position: fixed; inset: 0; z-index: 30; background: transparent; border: 0; cursor: default"></button></sc-if>
+
+<section aria-label="Perspektif dan filter dashboard" data-filter-anchor="1" style="background: #FFFFFF; border-radius: 16px; padding: 24px">
+<h2 style="font-size: 16px; line-height: 24px; font-weight: 700; margin: 0 0 12px">Pilih Perspektif Data Dashboard</h2>
+<div role="radiogroup" aria-label="Perspektif data" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 12px">
+<sc-for list="{{persps}}" as="pf" hint-placeholder-count="2">
+<button type="button" role="radio" aria-checked="{{pf.active}}" onClick="{{pf.pick}}" style="display: flex; align-items: flex-start; gap: 16px; padding: 20px; font: inherit; text-align: left; color: #313336; background: {{pf.bg}}; border: 1px solid {{pf.bd}}; border-radius: 12px; cursor: pointer; box-sizing: border-box">
+<span aria-hidden="true" style="flex: none; width: 48px; height: 48px; border-radius: 50%; display: grid; place-items: center; background: {{pf.iconBg}}; color: {{pf.iconFg}}">
+<sc-if value="{{pf.isFas}}" hint-placeholder-val="{{ true }}"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round"><path d="M12 6v4"></path><path d="M14 14h-4"></path><path d="M14 18h-4"></path><path d="M14 8h-4"></path><path d="M18 12h2a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-9a2 2 0 0 1 2-2h2"></path><path d="M18 22V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v18"></path></svg></sc-if>
+<sc-if value="{{pf.isDom}}" hint-placeholder-val="{{ false }}"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg></sc-if>
+</span>
+<span style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px">
+<strong style="font-size: 16px; line-height: 24px; font-weight: 700; color: #0D6B67">{{pf.title}}</strong>
+<span style="font-size: 14px; line-height: 22px; color: #313336">{{pf.desc}}</span>
+</span>
+<span aria-hidden="true" style="flex: none; width: 22px; height: 22px; box-sizing: border-box; border-radius: 50%; border: 2px solid {{pf.ring}}; display: grid; place-items: center"><span style="width: 10px; height: 10px; border-radius: 50%; background: {{pf.dot}}"></span></span>
+</button>
+</sc-for>
+</div>
+
+<h2 style="font-size: 16px; line-height: 24px; font-weight: 700; margin: 24px 0 12px">Filter Data</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr)); gap: 8px">
+<sc-for list="{{filters}}" as="fd" hint-placeholder-count="7">
+<div style="position: relative; min-width: 0">
+<button type="button" aria-haspopup="listbox" aria-expanded="{{fd.open}}" aria-label="{{fd.aria}}" onClick="{{fd.toggle}}" style="width: 100%; height: 48px; display: flex; align-items: center; gap: 12px; padding: 0 14px; font: inherit; font-size: 14px; line-height: 22px; color: #313336; background: {{fd.bg}}; border: 1px solid {{fd.border}}; border-radius: 8px; cursor: pointer; text-align: left;box-sizing: border-box">
+<sc-if value="{{fd.isPeriod}}" hint-placeholder-val="{{ false }}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#62686F" aria-hidden="true" style="stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; flex: none"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect width="18" height="18" x="3" y="4" rx="2"></rect><path d="M3 10h18"></path></svg></sc-if>
+<span style="min-width: 0; flex: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-weight: {{fd.fw}}; color: {{fd.fg}}; padding-right: {{fd.padR}}">{{fd.display}}</span>
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#62686F" aria-hidden="true" style="stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex: none"><path d="m6 9 6 6 6-6"></path></svg>
+</button>
+<sc-if value="{{fd.isSet}}" hint-placeholder-val="{{ false }}"><button type="button" aria-label="{{fd.removeAria}}" title="{{fd.removeAria}}" onClick="{{fd.remove}}" style="position: absolute; top: 8px; right: 40px; width: 32px; height: 32px; display: grid; place-items: center; padding: 0; color: #16B3AC; background: transparent; border: 0; border-radius: 999px; cursor: pointer"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true" style="stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></button></sc-if>
+<sc-if value="{{fd.open}}" hint-placeholder-val="{{ false }}">
+<sc-if value="{{fd.isPeriod}}" hint-placeholder-val="{{ false }}">
+<div style="position: absolute; top: calc(100% + 6px); left: 0; z-index: 40; width: 560px; max-width: calc(100vw - 32px); background: #FFFFFF; color: #313336; border: 1px solid #E4E5E7; border-radius: 12px; box-shadow: 0 12px 32px rgba(49, 51, 54, 0.16); overflow: hidden">
+<div style="display: grid; grid-template-columns: 116px minmax(0, 1fr)">
+<div role="radiogroup" aria-label="Lama periode" style="display: flex; flex-direction: column; gap: 4px; border-right: 1px solid #E4E5E7; padding: 16px 8px">
+<sc-for list="{{fd.pp.modes}}" as="m" hint-placeholder-count="4">
+<button type="button" role="radio" aria-checked="{{m.active}}" onClick="{{m.pick}}" style="display: flex; align-items: center; justify-content: space-between; width: 100%; height: 40px; padding: 0 10px; font: inherit; font-size: 14px; line-height: 22px; color: {{m.fg}}; background: {{m.bg}}; font-weight: {{m.fw}}; border: 0; border-radius: 6px; cursor: pointer">
+{{m.label}}
+<sc-if value="{{m.active}}" hint-placeholder-val="{{ false }}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true" style="stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M20 6 9 17l-5-5"></path></svg></sc-if>
+</button>
+</sc-for>
+</div>
+<div style="min-width: 0; padding: 20px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin-bottom: 18px">
+<div>
+<span style="display: block; font-size: 12px; line-height: 18px; color: #62686F; margin-bottom: 6px">Tanggal Mulai</span>
+<div style="display: flex; align-items: center; min-height: 42px; background: #F1F2F3; padding: 8px 12px; border-radius: 8px; font-size: 14px; line-height: 22px; box-sizing: border-box">{{fd.pp.start}}</div>
+</div>
+<div>
+<span style="display: block; font-size: 12px; line-height: 18px; color: #62686F; margin-bottom: 6px">Tanggal Selesai</span>
+<div style="display: flex; align-items: center; min-height: 42px; background: #F1F2F3; padding: 8px 12px; border-radius: 8px; font-size: 14px; line-height: 22px; box-sizing: border-box">{{fd.pp.end}}</div>
+</div>
+</div>
+<sc-if value="{{fd.pp.isYears}}" hint-placeholder-val="{{ false }}">
+<div style="border: 1px solid #E4E5E7; border-radius: 8px; padding: 12px">
+<div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; font-size: 14px; line-height: 22px">
+<strong>{{fd.pp.yrRange}}</strong>
+<span style="display: flex; gap: 4px">
+<button type="button" aria-label="20 tahun sebelumnya" onClick="{{fd.pp.yrPrev}}" style="width: 32px; height: 32px; display: grid; place-items: center; background: transparent; border: 0; border-radius: 6px; color: #62686F; cursor: pointer"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true" style="stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="m15 18-6-6 6-6"></path></svg></button>
+<button type="button" aria-label="20 tahun berikutnya" onClick="{{fd.pp.yrNext}}" style="width: 32px; height: 32px; display: grid; place-items: center; background: transparent; border: 0; border-radius: 6px; color: #62686F; cursor: pointer"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true" style="stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="m9 18 6-6-6-6"></path></svg></button>
+</span>
+</div>
+<div style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px">
+<sc-for list="{{fd.pp.years}}" as="yr" hint-placeholder-count="20">
+<button type="button" aria-pressed="{{yr.active}}" disabled="{{yr.disabled}}" onClick="{{yr.pick}}" style="height: 38px; padding: 0; font: inherit; font-size: 14px; line-height: 22px; color: {{yr.fg}}; background: {{yr.bg}}; font-weight: {{yr.fw}}; border: 0; border-radius: 6px; cursor: {{yr.cursor}}">{{yr.label}}</button>
+</sc-for>
+</div>
+</div>
+</sc-if>
+<sc-if value="{{fd.pp.isSlots}}" hint-placeholder-val="{{ true }}">
+<div style="border: 1px solid #E4E5E7; border-radius: 8px; padding: 12px">
+<div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; font-size: 14px; line-height: 22px">
+<strong>{{fd.pp.year}}</strong>
+<span style="display: flex; gap: 4px">
+<button type="button" aria-label="Tahun sebelumnya" onClick="{{fd.pp.yearPrev}}" style="width: 32px; height: 32px; display: grid; place-items: center; background: transparent; border: 0; border-radius: 6px; color: #62686F; cursor: pointer"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true" style="stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="m15 18-6-6 6-6"></path></svg></button>
+<button type="button" aria-label="Tahun berikutnya" onClick="{{fd.pp.yearNext}}" style="width: 32px; height: 32px; display: grid; place-items: center; background: transparent; border: 0; border-radius: 6px; color: #62686F; cursor: pointer"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true" style="stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="m9 18 6-6-6-6"></path></svg></button>
+</span>
+</div>
+<div style="display: grid; grid-template-columns: {{fd.pp.slotCols}}; gap: 8px">
+<sc-for list="{{fd.pp.slots}}" as="sl" hint-placeholder-count="12">
+<button type="button" aria-pressed="{{sl.active}}" onClick="{{sl.pick}}" style="height: 38px; padding: 0 4px; font: inherit; font-size: 14px; line-height: 22px; color: {{sl.fg}}; background: {{sl.bg}}; font-weight: {{sl.fw}}; border: 1px solid {{sl.bd}}; border-radius: 6px; cursor: pointer">{{sl.label}}</button>
+</sc-for>
+</div>
+</div>
+</sc-if>
+</div>
+</div>
+<div style="display: flex; justify-content: flex-end; gap: 10px; border-top: 1px solid #E4E5E7; padding: 14px 20px">
+<button type="button" onClick="{{fd.pp.cancel}}" style="min-width: 100px; height: 40px; font: inherit; font-size: 14px; line-height: 22px; font-weight: 600; color: #16B3AC; background: #FFFFFF; border: 1px solid #16B3AC; border-radius: 8px; cursor: pointer">Batalkan</button>
+<button type="button" onClick="{{fd.pp.apply}}" style="min-width: 100px; height: 40px; font: inherit; font-size: 14px; line-height: 22px; font-weight: 600; color: #FFFFFF; background: #16B3AC; border: 0; border-radius: 8px; cursor: pointer">Terapkan</button>
+</div>
+</div>
+</sc-if>
+<sc-if value="{{fd.isList}}" hint-placeholder-val="{{ true }}">
+<div style="position: absolute; top: calc(100% + 6px); left: 0; z-index: 40; width: max(100%, 320px); max-width: calc(100vw - 32px); background: #FFFFFF; border: 1px solid #E4E5E7; border-radius: 12px; padding: 8px; box-shadow: 0 12px 32px rgba(49, 51, 54, 0.16); box-sizing: border-box">
+<sc-if value="{{fd.searchable}}" hint-placeholder-val="{{ false }}">
+<input type="search" aria-label="{{fd.placeholder}}" placeholder="{{fd.placeholder}}" value="{{fd.q}}" onChange="{{fd.onQ}}" style="width: 100%; height: 44px; margin-bottom: 8px; padding: 0 12px; font: inherit; font-size: 14px; line-height: 22px; color: #313336; border: 1px solid #CACCCF; border-radius: 8px; box-sizing: border-box">
+</sc-if>
+<div role="listbox" aria-label="{{fd.label}}" aria-multiselectable="{{fd.multi}}" style="max-height: 300px; overflow-y: auto; display: grid; gap: 2px">
+<sc-for list="{{fd.options}}" as="op" hint-placeholder-count="6">
+<button type="button" role="option" aria-selected="{{op.active}}" onClick="{{op.pick}}" style="display: flex; align-items: center; gap: 10px; width: 100%; min-height: 44px; padding: 6px 10px; font: inherit; font-size: 14px; line-height: 22px; font-weight: {{op.fw}}; color: #313336; text-align: left; background: {{op.bg}}; border: 0; border-radius: 8px; cursor: pointer; box-sizing: border-box">
+<sc-if value="{{op.multi}}" hint-placeholder-val="{{ false }}"><span aria-hidden="true" style="flex: none; width: 18px; height: 18px; box-sizing: border-box; border-radius: 4px; border: 1.5px solid {{op.boxBd}}; background: {{op.boxBg}}; display: grid; place-items: center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" style="stroke-width: 3; stroke-linecap: round; stroke-linejoin: round"><path d="M20 6 9 17l-5-5"></path></svg></span></sc-if>
+<span style="flex: 1; min-width: 0; display: flex; flex-direction: column">
+<span>{{op.label}}</span>
+<sc-if value="{{op.hasSub}}" hint-placeholder-val="{{ false }}"><span style="font-size: 12px; line-height: 18px; font-weight: 500; color: #62686F">{{op.sub}}</span></sc-if>
+</span>
+<sc-if value="{{op.check}}" hint-placeholder-val="{{ false }}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0D6B67" aria-hidden="true" style="stroke-width: 2.25; stroke-linecap: round; stroke-linejoin: round; flex: none"><path d="M20 6 9 17l-5-5"></path></svg></sc-if>
+</button>
+</sc-for>
+</div>
+<sc-if value="{{fd.none}}" hint-placeholder-val="{{ false }}"><div style="padding: 12px; font-size: 14px; line-height: 22px; color: #62686F">{{fd.noneText}}</div></sc-if>
+<sc-if value="{{fd.hasMore}}" hint-placeholder-val="{{ false }}"><div style="padding: 8px 10px 2px; font-size: 12px; line-height: 18px; color: #62686F">{{fd.more}}</div></sc-if>
+<sc-if value="{{fd.multi}}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; justify-content: space-between; gap: 8px; margin-top: 8px; padding-top: 8px; border-top: 1px solid #E4E5E7">
+<button type="button" onClick="{{fd.clear}}" style="height: 40px; padding: 0 12px; font: inherit; font-size: 14px; line-height: 22px; font-weight: 600; color: #16B3AC; background: transparent; border: 0; border-radius: 8px; cursor: pointer">Hapus Pilihan</button>
+<button type="button" onClick="{{fd.done}}" style="height: 40px; padding: 0 16px; font: inherit; font-size: 14px; line-height: 22px; font-weight: 600; color: #FFFFFF; background: #16B3AC; border: 0; border-radius: 8px; cursor: pointer">Selesai</button>
+</div>
+</sc-if>
+</div>
+</sc-if>
+</sc-if>
+</div>
+</sc-for>
+</div>
+
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-top:20px">
+<span style="display: inline-flex; align-items: center; gap: 8px; font-size: 14px; line-height: 22px; color: #313336">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#62686F" aria-hidden="true" style="stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex: none"><circle cx="12" cy="12" r="10"></circle><path d="M12 16v-4"></path><path d="M12 8h.01"></path></svg>
+<span>Sumber data kiriman ke SATUSEHAT yang ditampilkan berdasarkan laporan <strong style="font-weight: 700; color: #0D6B67">{{facInfo}}</strong></span>
+</span>
+<div style="display: flex; gap: 8px; flex-wrap: wrap">
+<button type="button" onClick="{{reset}}" style="height: 48px; padding: 0 20px; display: inline-flex; align-items: center; gap: 8px; font: inherit; font-size: 16px; line-height: 24px; font-weight: 600; color: #16B3AC; background: #FFFFFF; border: 1px solid #16B3AC; border-radius: 8px; cursor: pointer">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true" style="stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path><path d="M3 3v5h5"></path></svg>
+Reset
+</button>
+</div>
+</div>
+</section>
+<sc-if value="{{stickyOn}}" hint-placeholder-val="{{ false }}">
+<div style="position: sticky; top: 0; height: 0; z-index: 60">
+<sc-if value="{{floatOn}}" hint-placeholder-val="{{ false }}"><div onClick="{{closeFloat}}" aria-hidden="true" style="position: fixed; inset: 0; background: rgba(20, 19, 19, 0.24)"></div></sc-if>
+<div style="position: absolute; left: 0; right: 0; top: 12px">
+<sc-if value="{{compactOn}}" hint-placeholder-val="{{ true }}">
+<div role="region" aria-label="Ringkasan filter" style="display: flex; align-items: center; gap: 12px; height: 64px; padding: 0 12px 0 20px; box-sizing: border-box; background: #FFFFFF; border: 1px solid #E4E5E7; border-radius: 16px; box-shadow: 0 8px 24px rgba(20, 19, 19, 0.12); white-space: nowrap; letter-spacing: 0.25px">
+<span style="display: inline-flex; align-items: center; gap: 8px; flex: none; font-size: 16px; line-height: 20px; font-weight: 700; letter-spacing: 0.5px; color: #313336"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#16B3AC" aria-hidden="true" style="stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M22 3H2l8 9.46V19l4 2v-8.54L22 3z"></path></svg>Filter<span title="{{activeTitle}}" style="display: inline-grid; place-items: center; min-width: 26px; height: 26px; padding: 0 8px; box-sizing: border-box; border-radius: 16px; border: 1px solid {{badgeBd}}; background: {{badgeBg}}; color: {{badgeFg}}; font-size: 12px; line-height: 18px; font-weight: 700; letter-spacing: 0.25px">{{activeCount}}</span></span>
+<span aria-hidden="true" style="flex: none; width: 1px; height: 32px; background: #E4E5E7"></span>
+<div title="{{chipTitle}}" data-chip-scroll="1" style="flex: 1; min-width: 0; display: flex; align-items: center; gap: 8px; overflow-x: auto; overflow-y: hidden; overscroll-behavior-x: contain; scrollbar-width: none; padding: 0 32px 0 8px; margin-left: -8px; -webkit-mask-image: linear-gradient(90deg, transparent, #000 10px, #000 calc(100% - 32px), transparent); mask-image: linear-gradient(90deg, transparent 0, #000 10px, #000 calc(100% - 32px), transparent)">
+<sc-for list="{{chips}}" as="ch" hint-placeholder-count="6"><span style="flex: none; display: inline-flex; align-items: center; gap: 4px; height: 26px; padding: 0 {{ch.padR}} 0 11px; box-sizing: border-box; border-radius: 16px; background: {{ch.bg}}; border: 1px solid {{ch.bd}}; color: {{ch.fg}}; font-size: 12px; line-height: 18px; font-weight: 700; letter-spacing: 0.25px"><span onClick="{{openFloat}}" title="{{ch.title}}" style="display: inline-flex; align-items: center; gap: 4px; cursor: pointer"><sc-if value="{{ch.isPeriod}}" hint-placeholder-val="{{ false }}"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true" style="stroke-width: 2.25; stroke-linecap: round; stroke-linejoin: round"><rect x="3" y="4" width="18" height="18" rx="2"></rect><path d="M16 2v4M8 2v4M3 10h18"></path></svg></sc-if>{{ch.value}}</span><sc-if value="{{ch.hasX}}" hint-placeholder-val="{{ false }}"><button type="button" onClick="{{ch.clear}}" aria-label="Hapus filter {{ch.label}}" title="Hapus filter {{ch.label}}" style="display: inline-grid; place-items: center; width: 16px; height: 16px; padding: 0; margin: 0; color: inherit; background: transparent; border: 0; border-radius: 8px; cursor: pointer"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true" style="stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round"><path d="M18 6 6 18M6 6l12 12"></path></svg></button></sc-if></span></sc-for>
+</div>
+<span style="flex: none; font-size: 12px; line-height: 18px; color: #62686F">{{summaryCount}}</span>
+<button type="button" onClick="{{reset}}" title="Reset semua filter" style="flex: none; display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 16px; font: inherit; font-size: 16px; line-height: 16px; font-weight: 600; letter-spacing: 0.5px; color: #16B3AC; background: #FFFFFF; border: 1px solid #16B3AC; border-radius: 8px; cursor: pointer"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true" style="stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path><path d="M3 3v5h5"></path></svg>Reset</button>
+<button type="button" onClick="{{openFloat}}" style="flex: none; display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 16px; font: inherit; font-size: 16px; line-height: 16px; font-weight: 600; letter-spacing: 0.5px; color: #FFFFFF; background: #16B3AC; border: 1px solid #16B3AC; border-radius: 8px; cursor: pointer">Ubah filter<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true" style="stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="m6 9 6 6 6-6"></path></svg></button>
+</div>
+</sc-if>
+<sc-if value="{{floatOn}}" hint-placeholder-val="{{ false }}">
+<section aria-label="Filter dashboard (melayang)" style="background: #FFFFFF; border: 1px solid #E4E5E7; border-radius: 16px; padding: 24px; box-shadow: 0 12px 32px rgba(20, 19, 19, 0.16)">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 0 0 8px"><h2 style="font-size: 16px; line-height: 20px; font-weight: 700; letter-spacing: 0.5px; margin: 0">Filter Data</h2><button type="button" onClick="{{closeFloat}}" aria-label="Kecilkan filter" style="display: inline-flex; align-items: center; gap: 6px; height: 32px; padding: 0 10px; font: inherit; font-size: 14px; line-height: 22px; font-weight: 600; color: #16B3AC; background: transparent; border: 0; border-radius: 6px; cursor: pointer">Kecilkan<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true" style="stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="m18 15-6-6-6 6"></path></svg></button></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr)); gap: 8px">
+<sc-for list="{{filters}}" as="fd" hint-placeholder-count="7">
+<div style="position: relative; min-width: 0">
+<button type="button" aria-haspopup="listbox" aria-expanded="{{fd.open}}" aria-label="{{fd.aria}}" onClick="{{fd.toggle}}" style="width: 100%; height: 48px; display: flex; align-items: center; gap: 12px; padding: 0 14px; font: inherit; font-size: 14px; line-height: 22px; color: #313336; background: {{fd.bg}}; border: 1px solid {{fd.border}}; border-radius: 8px; cursor: pointer; text-align: left;box-sizing: border-box">
+<sc-if value="{{fd.isPeriod}}" hint-placeholder-val="{{ false }}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#62686F" aria-hidden="true" style="stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; flex: none"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect width="18" height="18" x="3" y="4" rx="2"></rect><path d="M3 10h18"></path></svg></sc-if>
+<span style="min-width: 0; flex: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-weight: {{fd.fw}}; color: {{fd.fg}}; padding-right: {{fd.padR}}">{{fd.display}}</span>
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#62686F" aria-hidden="true" style="stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex: none"><path d="m6 9 6 6 6-6"></path></svg>
+</button>
+<sc-if value="{{fd.isSet}}" hint-placeholder-val="{{ false }}"><button type="button" aria-label="{{fd.removeAria}}" title="{{fd.removeAria}}" onClick="{{fd.remove}}" style="position: absolute; top: 8px; right: 40px; width: 32px; height: 32px; display: grid; place-items: center; padding: 0; color: #16B3AC; background: transparent; border: 0; border-radius: 999px; cursor: pointer"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true" style="stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></button></sc-if>
+<sc-if value="{{fd.open}}" hint-placeholder-val="{{ false }}">
+<sc-if value="{{fd.isPeriod}}" hint-placeholder-val="{{ false }}">
+<div style="position: absolute; top: calc(100% + 6px); left: 0; z-index: 40; width: 560px; max-width: calc(100vw - 32px); background: #FFFFFF; color: #313336; border: 1px solid #E4E5E7; border-radius: 12px; box-shadow: 0 12px 32px rgba(49, 51, 54, 0.16); overflow: hidden">
+<div style="display: grid; grid-template-columns: 116px minmax(0, 1fr)">
+<div role="radiogroup" aria-label="Lama periode" style="display: flex; flex-direction: column; gap: 4px; border-right: 1px solid #E4E5E7; padding: 16px 8px">
+<sc-for list="{{fd.pp.modes}}" as="m" hint-placeholder-count="4">
+<button type="button" role="radio" aria-checked="{{m.active}}" onClick="{{m.pick}}" style="display: flex; align-items: center; justify-content: space-between; width: 100%; height: 40px; padding: 0 10px; font: inherit; font-size: 14px; line-height: 22px; color: {{m.fg}}; background: {{m.bg}}; font-weight: {{m.fw}}; border: 0; border-radius: 6px; cursor: pointer">
+{{m.label}}
+<sc-if value="{{m.active}}" hint-placeholder-val="{{ false }}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true" style="stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M20 6 9 17l-5-5"></path></svg></sc-if>
+</button>
+</sc-for>
+</div>
+<div style="min-width: 0; padding: 20px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin-bottom: 18px">
+<div>
+<span style="display: block; font-size: 12px; line-height: 18px; color: #62686F; margin-bottom: 6px">Tanggal Mulai</span>
+<div style="display: flex; align-items: center; min-height: 42px; background: #F1F2F3; padding: 8px 12px; border-radius: 8px; font-size: 14px; line-height: 22px; box-sizing: border-box">{{fd.pp.start}}</div>
+</div>
+<div>
+<span style="display: block; font-size: 12px; line-height: 18px; color: #62686F; margin-bottom: 6px">Tanggal Selesai</span>
+<div style="display: flex; align-items: center; min-height: 42px; background: #F1F2F3; padding: 8px 12px; border-radius: 8px; font-size: 14px; line-height: 22px; box-sizing: border-box">{{fd.pp.end}}</div>
+</div>
+</div>
+<sc-if value="{{fd.pp.isYears}}" hint-placeholder-val="{{ false }}">
+<div style="border: 1px solid #E4E5E7; border-radius: 8px; padding: 12px">
+<div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; font-size: 14px; line-height: 22px">
+<strong>{{fd.pp.yrRange}}</strong>
+<span style="display: flex; gap: 4px">
+<button type="button" aria-label="20 tahun sebelumnya" onClick="{{fd.pp.yrPrev}}" style="width: 32px; height: 32px; display: grid; place-items: center; background: transparent; border: 0; border-radius: 6px; color: #62686F; cursor: pointer"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true" style="stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="m15 18-6-6 6-6"></path></svg></button>
+<button type="button" aria-label="20 tahun berikutnya" onClick="{{fd.pp.yrNext}}" style="width: 32px; height: 32px; display: grid; place-items: center; background: transparent; border: 0; border-radius: 6px; color: #62686F; cursor: pointer"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true" style="stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="m9 18 6-6-6-6"></path></svg></button>
+</span>
+</div>
+<div style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px">
+<sc-for list="{{fd.pp.years}}" as="yr" hint-placeholder-count="20">
+<button type="button" aria-pressed="{{yr.active}}" disabled="{{yr.disabled}}" onClick="{{yr.pick}}" style="height: 38px; padding: 0; font: inherit; font-size: 14px; line-height: 22px; color: {{yr.fg}}; background: {{yr.bg}}; font-weight: {{yr.fw}}; border: 0; border-radius: 6px; cursor: {{yr.cursor}}">{{yr.label}}</button>
+</sc-for>
+</div>
+</div>
+</sc-if>
+<sc-if value="{{fd.pp.isSlots}}" hint-placeholder-val="{{ true }}">
+<div style="border: 1px solid #E4E5E7; border-radius: 8px; padding: 12px">
+<div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; font-size: 14px; line-height: 22px">
+<strong>{{fd.pp.year}}</strong>
+<span style="display: flex; gap: 4px">
+<button type="button" aria-label="Tahun sebelumnya" onClick="{{fd.pp.yearPrev}}" style="width: 32px; height: 32px; display: grid; place-items: center; background: transparent; border: 0; border-radius: 6px; color: #62686F; cursor: pointer"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true" style="stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="m15 18-6-6 6-6"></path></svg></button>
+<button type="button" aria-label="Tahun berikutnya" onClick="{{fd.pp.yearNext}}" style="width: 32px; height: 32px; display: grid; place-items: center; background: transparent; border: 0; border-radius: 6px; color: #62686F; cursor: pointer"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true" style="stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="m9 18 6-6-6-6"></path></svg></button>
+</span>
+</div>
+<div style="display: grid; grid-template-columns: {{fd.pp.slotCols}}; gap: 8px">
+<sc-for list="{{fd.pp.slots}}" as="sl" hint-placeholder-count="12">
+<button type="button" aria-pressed="{{sl.active}}" onClick="{{sl.pick}}" style="height: 38px; padding: 0 4px; font: inherit; font-size: 14px; line-height: 22px; color: {{sl.fg}}; background: {{sl.bg}}; font-weight: {{sl.fw}}; border: 1px solid {{sl.bd}}; border-radius: 6px; cursor: pointer">{{sl.label}}</button>
+</sc-for>
+</div>
+</div>
+</sc-if>
+</div>
+</div>
+<div style="display: flex; justify-content: flex-end; gap: 10px; border-top: 1px solid #E4E5E7; padding: 14px 20px">
+<button type="button" onClick="{{fd.pp.cancel}}" style="min-width: 100px; height: 40px; font: inherit; font-size: 14px; line-height: 22px; font-weight: 600; color: #16B3AC; background: #FFFFFF; border: 1px solid #16B3AC; border-radius: 8px; cursor: pointer">Batalkan</button>
+<button type="button" onClick="{{fd.pp.apply}}" style="min-width: 100px; height: 40px; font: inherit; font-size: 14px; line-height: 22px; font-weight: 600; color: #FFFFFF; background: #16B3AC; border: 0; border-radius: 8px; cursor: pointer">Terapkan</button>
+</div>
+</div>
+</sc-if>
+<sc-if value="{{fd.isList}}" hint-placeholder-val="{{ true }}">
+<div style="position: absolute; top: calc(100% + 6px); left: 0; z-index: 40; width: max(100%, 320px); max-width: calc(100vw - 32px); background: #FFFFFF; border: 1px solid #E4E5E7; border-radius: 12px; padding: 8px; box-shadow: 0 12px 32px rgba(49, 51, 54, 0.16); box-sizing: border-box">
+<sc-if value="{{fd.searchable}}" hint-placeholder-val="{{ false }}">
+<input type="search" aria-label="{{fd.placeholder}}" placeholder="{{fd.placeholder}}" value="{{fd.q}}" onChange="{{fd.onQ}}" style="width: 100%; height: 44px; margin-bottom: 8px; padding: 0 12px; font: inherit; font-size: 14px; line-height: 22px; color: #313336; border: 1px solid #CACCCF; border-radius: 8px; box-sizing: border-box">
+</sc-if>
+<div role="listbox" aria-label="{{fd.label}}" aria-multiselectable="{{fd.multi}}" style="max-height: 300px; overflow-y: auto; display: grid; gap: 2px">
+<sc-for list="{{fd.options}}" as="op" hint-placeholder-count="6">
+<button type="button" role="option" aria-selected="{{op.active}}" onClick="{{op.pick}}" style="display: flex; align-items: center; gap: 10px; width: 100%; min-height: 44px; padding: 6px 10px; font: inherit; font-size: 14px; line-height: 22px; font-weight: {{op.fw}}; color: #313336; text-align: left; background: {{op.bg}}; border: 0; border-radius: 8px; cursor: pointer; box-sizing: border-box">
+<sc-if value="{{op.multi}}" hint-placeholder-val="{{ false }}"><span aria-hidden="true" style="flex: none; width: 18px; height: 18px; box-sizing: border-box; border-radius: 4px; border: 1.5px solid {{op.boxBd}}; background: {{op.boxBg}}; display: grid; place-items: center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" style="stroke-width: 3; stroke-linecap: round; stroke-linejoin: round"><path d="M20 6 9 17l-5-5"></path></svg></span></sc-if>
+<span style="flex: 1; min-width: 0; display: flex; flex-direction: column">
+<span>{{op.label}}</span>
+<sc-if value="{{op.hasSub}}" hint-placeholder-val="{{ false }}"><span style="font-size: 12px; line-height: 18px; font-weight: 500; color: #62686F">{{op.sub}}</span></sc-if>
+</span>
+<sc-if value="{{op.check}}" hint-placeholder-val="{{ false }}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0D6B67" aria-hidden="true" style="stroke-width: 2.25; stroke-linecap: round; stroke-linejoin: round; flex: none"><path d="M20 6 9 17l-5-5"></path></svg></sc-if>
+</button>
+</sc-for>
+</div>
+<sc-if value="{{fd.none}}" hint-placeholder-val="{{ false }}"><div style="padding: 12px; font-size: 14px; line-height: 22px; color: #62686F">{{fd.noneText}}</div></sc-if>
+<sc-if value="{{fd.hasMore}}" hint-placeholder-val="{{ false }}"><div style="padding: 8px 10px 2px; font-size: 12px; line-height: 18px; color: #62686F">{{fd.more}}</div></sc-if>
+<sc-if value="{{fd.multi}}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; justify-content: space-between; gap: 8px; margin-top: 8px; padding-top: 8px; border-top: 1px solid #E4E5E7">
+<button type="button" onClick="{{fd.clear}}" style="height: 40px; padding: 0 12px; font: inherit; font-size: 14px; line-height: 22px; font-weight: 600; color: #16B3AC; background: transparent; border: 0; border-radius: 8px; cursor: pointer">Hapus Pilihan</button>
+<button type="button" onClick="{{fd.done}}" style="height: 40px; padding: 0 16px; font: inherit; font-size: 14px; line-height: 22px; font-weight: 600; color: #FFFFFF; background: #16B3AC; border: 0; border-radius: 8px; cursor: pointer">Selesai</button>
+</div>
+</sc-if>
+</div>
+</sc-if>
+</sc-if>
+</div>
+</sc-for>
+</div>
+<div style="display: flex; justify-content: flex-end; margin-top: 16px">
+<button type="button" onClick="{{reset}}" style="height: 48px; padding: 0 20px; display: inline-flex; align-items: center; gap: 8px; font: inherit; font-size: 16px; line-height: 24px; font-weight: 600; color: #16B3AC; background: #FFFFFF; border: 1px solid #16B3AC; border-radius: 8px; cursor: pointer"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true" style="stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path><path d="M3 3v5h5"></path></svg>Reset</button>
+</div>
+</section>
+</sc-if>
+</div>
+</div>
+</sc-if>
+
+
+<sc-if value="{{isDash}}" hint-placeholder-val="{{ true }}">
+<sc-for list="{{blocks}}" as="b" hint-placeholder-count="4">
+
+<sc-if value="{{b.isHead}}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; align-items: center; gap: 8px; margin: 32px 0 16px">
+<span aria-hidden="true" style="width: 6px; height: 30px; border-radius: 8px; background: #16B3AC; flex: none"></span>
+<h2 style="margin: 0; font-size: 18px; line-height: 22.5px; font-weight: 800; letter-spacing: 0.5px; color: #313336">{{b.title}}</h2>
+</div>
+</sc-if>
+
+<sc-if value="{{b.isEmpty}}" hint-placeholder-val="{{ false }}">
+<div role="status" style="margin-top: 24px; padding: 48px 24px; text-align: center; background: #FFFFFF; border: 1px solid #E4E5E7; border-radius: 16px; color: #62686F">Tidak ada kasus pada periode dan kombinasi filter ini. Ubah filter atau pilih periode lain.</div>
+</sc-if>
+
+<sc-if value="{{b.isKpis}}" hint-placeholder-val="{{ false }}">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr)); gap: 16px; margin-bottom: 16px">
+<sc-for list="{{b.kpis}}" as="k" hint-placeholder-count="5">
+<button type="button" onClick="{{k.open}}" title="{{k.tip}}" style="position: relative; overflow: hidden; min-height: 126px; height: 100%; display: flex; flex-direction: column; align-items: flex-start; gap: 4px; padding: 16px; border: 1px solid #E4E5E7; font: inherit; text-align: left; color: #FFFFFF; background: #094845; border-radius: 16px; cursor: pointer; box-sizing: border-box">
+<img src="/_blob/d11988ba85708935939f393adb6c8a58" alt="" aria-hidden="true" style="position: absolute; right: -40px; top: 0; width: 126px; height: 126px; pointer-events: none">
+<span style="position: relative; font-size: 12px; line-height: 15px; font-weight: 400; color: #FFFFFF">{{k.title}}</span>
+<span style="position: relative; font-size: 24px; line-height: 30px; font-weight: 700; font-variant-numeric: tabular-nums">{{k.value}}</span>
+<span style="position: relative; align-self: stretch; display: flex; align-items: center; gap: 12px; margin-top: auto; padding-top: 12px">
+<span style="display: inline-flex; align-items: center; gap: 4px; padding: 3px 10px; border-radius: 999px; background: {{k.pillBg}}; color: {{k.pillFg}}; border: 1px solid {{k.pillBd}}; font-size: 12px; line-height: 18px; font-weight: 700; white-space: nowrap; font-variant-numeric: tabular-nums">
+<sc-if value="{{k.up}}" hint-placeholder-val="{{ true }}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true" style="stroke-width: 2.25; stroke-linecap: round; stroke-linejoin: round"><path d="m5 12 7-7 7 7"></path><path d="M12 19V5"></path></svg></sc-if>
+<sc-if value="{{k.down}}" hint-placeholder-val="{{ false }}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true" style="stroke-width: 2.25; stroke-linecap: round; stroke-linejoin: round"><path d="M12 5v14"></path><path d="m19 12-7 7-7-7"></path></svg></sc-if>
+<sc-if value="{{k.tOk}}" hint-placeholder-val="{{ false }}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true" style="stroke-width: 2.25; stroke-linecap: round; stroke-linejoin: round"><path d="M20 6 9 17l-5-5"></path></svg></sc-if>
+<sc-if value="{{k.tBad}}" hint-placeholder-val="{{ false }}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true" style="stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><circle cx="12" cy="12" r="10"></circle><path d="M12 8v4"></path><path d="M12 16h.01"></path></svg></sc-if>
+{{k.delta}}</span>
+<span style="flex: 1; min-width: 0; font-size: 10px; line-height: 13px; font-weight: 500; color: #FFFFFF">{{k.note}}</span>
+</span>
+</button>
+</sc-for>
+</div>
+</sc-if>
+
+<sc-if value="{{b.isLine}}" hint-placeholder-val="{{ false }}">
+<section style="background: #FFFFFF; border: 1px solid #EBECEE; border-radius: 16px; padding: 24px; margin-bottom: 16px">
+<div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap">
+<h3 style="margin: 0; font-size: 16px; line-height: 20px; font-weight: 700">{{b.line.title}}</h3>
+<button type="button" onClick="{{b.line.calc}}" aria-label="Cara hitung {{b.line.title}}" title="Cara hitung" style="width: 32px; height: 32px; display: grid; place-items: center; padding: 0; color: #62686F; background: transparent; border: 0; border-radius: 8px; cursor: pointer"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true" style="stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><circle cx="12" cy="12" r="10"></circle><path d="M12 16v-4"></path><path d="M12 8h.01"></path></svg></button>
+<sc-if value="{{b.line.hasSub}}" hint-placeholder-val="{{ false }}"><span style="margin-left: auto; padding: 4px 12px; background: #F1F2F3; border-radius: 999px; font-size: 14px; line-height: 22px; font-weight: 600">{{b.line.sub}}</span></sc-if>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px 32px; margin: 12px 0 8px">
+<sc-for list="{{b.line.legend}}" as="lg" hint-placeholder-count="2"><span style="display: inline-flex; align-items: center; gap: 8px; font-size: 14px; line-height: 22px"><span style="width: 12px; height: 12px; border-radius: 50%; background: {{lg.color}}"></span>{{lg.label}}</span></sc-for>
+</div>
+<div style="display: flex; margin-top: 24px">
+<div aria-hidden="true" style="position: relative; width: 60px; height: 260px; flex: none">
+<sc-for list="{{b.line.ticks}}" as="tk" hint-placeholder-count="5"><span style="position: absolute; right: 12px; top: {{tk.top}}; transform: translateY(-50%); font-size: 12px; line-height: 18px; color: #62686F; font-variant-numeric: tabular-nums">{{tk.label}}</span></sc-for>
+</div>
+<div style="position: relative; flex: 1; min-width: 0; height: 260px">
+<sc-for list="{{b.line.ticks}}" as="tk" hint-placeholder-count="5"><span aria-hidden="true" style="position: absolute; left: 0; right: 0; top: {{tk.top}}; border-top: 1px solid #E4E5E7"></span></sc-for>
+<sc-for list="{{b.line.cols}}" as="c" hint-placeholder-count="12"><span aria-hidden="true" style="position: absolute; top: 0; bottom: 0; left: {{c.left}}; width: {{c.width}}; background: {{c.bg}}"></span></sc-for>
+<sc-for list="{{b.line.areas}}" as="ar" hint-placeholder-count="1"><svg viewBox="0 0 1000 260" preserveAspectRatio="none" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none"><path d="{{ar.d}}" style="fill: {{ar.fill}}; stroke: none"></path></svg></sc-for>
+<sc-for list="{{b.line.paths}}" as="pth" hint-placeholder-count="2"><svg viewBox="0 0 1000 260" preserveAspectRatio="none" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none"><path d="{{pth.d}}" style="fill: none; stroke: {{pth.color}}; stroke-width: 2.5; stroke-linejoin: round; stroke-linecap: round; vector-effect: non-scaling-stroke"></path></svg></sc-for>
+<sc-for list="{{b.line.dots}}" as="dt" hint-placeholder-count="0"><span aria-hidden="true" style="position: absolute; left: {{dt.left}}; top: {{dt.top}}; width: 10px; height: 10px; margin: -5px 0 0 -5px; box-sizing: border-box; border-radius: 50%; background: #FFFFFF; border: 2px solid {{dt.color}}; pointer-events: none"></span></sc-for>
+<sc-for list="{{b.line.cols}}" as="c" hint-placeholder-count="12"><button type="button" aria-label="{{c.aria}}" onMouseEnter="{{c.enter}}" onFocus="{{c.enter}}" onMouseLeave="{{c.leave}}" onBlur="{{c.leave}}" style="position: absolute; top: 0; bottom: 0; left: {{c.left}}; width: {{c.width}}; padding: 0; background: transparent; border: 0; cursor: pointer"></button></sc-for>
+<sc-if value="{{b.line.hasTip}}" hint-placeholder-val="{{ false }}">
+<div role="status" style="position: absolute; left: {{b.line.tip.left}}; top: -12px; transform: translateX({{b.line.tip.tx}}); width: 300px; max-width: 80vw; background: #313336; color: #FFFFFF; border-radius: 10px; padding: 12px 16px; box-sizing: border-box; box-shadow: 0 10px 28px rgba(20, 19, 19, 0.22); pointer-events: none; z-index: 5">
+<div style="text-align: right; font-size: 12px; line-height: 18px; color: #A6F0A5; margin-bottom: 4px">{{b.line.tip.title}}</div>
+<sc-for list="{{b.line.tip.rows}}" as="tr" hint-placeholder-count="2">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 4px 0">
+<span style="display: inline-flex; align-items: center; gap: 8px; font-size: 14px; line-height: 20px; color: #E4E5E7"><span style="width: 10px; height: 10px; border-radius: 50%; background: {{tr.color}}; flex: none"></span>{{tr.label}}</span>
+<strong style="font-size: 16px; line-height: 24px; font-weight: 700; white-space: nowrap; font-variant-numeric: tabular-nums">{{tr.value}}</strong>
+</div>
+</sc-for>
+</div>
+</sc-if>
+</div>
+</div>
+<div aria-hidden="true" style="display: flex; margin: 10px 0 0 60px">
+<sc-for list="{{b.line.cols}}" as="c" hint-placeholder-count="12"><span style="flex: 1; min-width: 0; text-align: center; font-size: 12px; line-height: 18px; color: #313336; white-space: nowrap; overflow: hidden">{{c.label}}</span></sc-for>
+</div>
+</section>
+</sc-if>
+
+<sc-if value="{{b.isGeo}}" hint-placeholder-val="{{ false }}">
+<section style="background: #FFFFFF; border: 1px solid #EBECEE; border-radius: 16px; padding: 24px; margin-bottom: 16px">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px 24px; flex-wrap: wrap">
+<div style="min-width: 0; display: flex; flex-direction: column; gap: 2px">
+<div style="display: flex; align-items: center; gap: 4px">
+<h3 style="margin: 0; font-size: 16px; line-height: 20px; font-weight: 700">{{b.geo.title}}</h3>
+<button type="button" onClick="{{b.geo.calc}}" aria-label="Cara hitung {{b.geo.title}}" title="Cara hitung" style="width: 32px; height: 32px; display: grid; place-items: center; padding: 0; color: #62686F; background: transparent; border: 0; border-radius: 8px; cursor: pointer"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true" style="stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><circle cx="12" cy="12" r="10"></circle><path d="M12 16v-4"></path><path d="M12 8h.01"></path></svg></button>
+</div>
+<span style="font-size: 14px; line-height: 22px; color: #62686F">{{b.geo.caption}}</span>
+</div>
+<div role="tablist" aria-label="Metrik peta" style="display: inline-flex; flex-wrap: wrap; gap: 4px; padding: 4px; background: #FFFFFF; border: 1px solid #E4E5E7; border-radius: 10px">
+<sc-for list="{{b.geo.seg}}" as="sg" hint-placeholder-count="3"><button type="button" role="tab" aria-selected="{{sg.active}}" onClick="{{sg.pick}}" style="height: 36px; padding: 0 14px; font: inherit; font-size: 14px; line-height: 22px; color: {{sg.fg}}; font-weight: {{sg.fw}}; background: {{sg.bg}}; border: 0; border-radius: 7px; cursor: pointer; white-space: nowrap">{{sg.label}}</button></sc-for>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 16px 24px; margin: 20px 0 24px">
+<sc-for list="{{b.geo.stats}}" as="sx" hint-placeholder-count="4">
+<div style="display: flex; flex-direction: column; gap: 2px; min-width: 0">
+<span style="display: flex; align-items: center; gap: 8px; font-size: 14px; line-height: 22px; color: #313336"><sc-if value="{{sx.hasDot}}" hint-placeholder-val="{{ false }}"><span style="width: 10px; height: 10px; border-radius: 50%; background: {{sx.dot}}; flex: none"></span></sc-if>{{sx.label}}</span>
+<span style="font-size: 20px; line-height: 28px; font-weight: 700; color: #313336; overflow-wrap: anywhere">{{sx.value}}<small style="font-size: 16px; line-height: 24px; font-weight: 600; color: #62686F">{{sx.sub}}</small></span>
+</div>
+</sc-for>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start">
+<div style="flex: 1 1 300px; min-width: 0">
+<div style="max-height: 440px; overflow-y: auto; padding-right: 8px; display: grid; gap: 4px; align-content: start">
+<sc-for list="{{b.geo.bars}}" as="gb" hint-placeholder-count="7">
+<div onMouseEnter="{{gb.enter}}" onMouseLeave="{{gb.leave}}" style="display: grid; grid-template-columns: minmax(96px, 150px) minmax(60px, 1fr) 64px; align-items: center; gap: 14px; min-height: 44px; padding: 0 8px; border-radius: 8px; background: {{gb.bg}}">
+<button type="button" onClick="{{gb.pick}}" title="Terapkan filter {{gb.label}}" style="justify-self: end; font: inherit; font-size: 14px; line-height: 22px; text-align: right; padding: 4px 0; color: #313336; background: transparent; border: 0; cursor: pointer; text-decoration: underline; text-decoration-color: #CACCCF; text-underline-offset: 3px">{{gb.label}}</button>
+<span style="display: block; height: 20px"><span style="display: block; height: 100%; width: {{gb.width}}; background: #16B3AC; border-radius: 4px"></span></span>
+<strong style="text-align: right; font-size: 14px; line-height: 22px; font-weight: 700; font-variant-numeric: tabular-nums">{{gb.value}}</strong>
+</div>
+</sc-for>
+<sc-if value="{{b.geo.noBars}}" hint-placeholder-val="{{ false }}"><div style="padding: 24px 8px; color: #62686F">Belum ada data wilayah pada filter ini.</div></sc-if>
+</div>
+</div>
+<div style="flex: 2.4 1 520px; min-width: 0">
+<div style="position: relative">
+<div onMouseDown="{{b.geo.down}}" onMouseMove="{{b.geo.move}}" onMouseUp="{{b.geo.up}}" onMouseLeave="{{b.geo.up}}" style="position: relative; overflow: hidden; background: #FAFDFF; border-radius: 16px; padding: 64px 72px 24px 20px; cursor: {{b.geo.cursor}}; user-select: none">
+<div style="position: relative; width: 100%; aspect-ratio: 792.546 / 316.664; transform: {{b.geo.transform}}; transform-origin: 50% 50%; transition: transform 160ms ease">
+<sc-if value="{{b.geo.loading}}" hint-placeholder-val="{{ false }}"><div role="status" style="position: absolute; inset: 0; display: grid; place-items: center; font-size: 14px; line-height: 22px; color: #62686F">{{b.geo.loadText}}</div></sc-if>
+<sc-if value="{{b.geo.hasCtx}}" hint-placeholder-val="{{ false }}"><svg viewBox="{{b.geo.vb}}" preserveAspectRatio="xMidYMid meet" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none"><path d="{{b.geo.ctx}}" style="fill: #E4E5E7; stroke: #FFFFFF; stroke-width: 0.6; stroke-linejoin: round; vector-effect: non-scaling-stroke"></path></svg></sc-if>
+<sc-for list="{{b.geo.shapes}}" as="pv" hint-placeholder-count="0">
+<svg viewBox="{{b.geo.vb}}" preserveAspectRatio="xMidYMid meet" role="img" aria-label="{{pv.aria}}" style="position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none"><path d="{{pv.d}}" onMouseEnter="{{pv.enter}}" onMouseLeave="{{pv.leave}}" onClick="{{pv.click}}" style="fill: {{pv.fill}}; stroke: #FFFFFF; stroke-width: 0.8; stroke-linejoin: round; vector-effect: non-scaling-stroke; pointer-events: auto; cursor: pointer"></path></svg>
+</sc-for>
+<sc-if value="{{b.geo.hasHl}}" hint-placeholder-val="{{ false }}"><svg viewBox="{{b.geo.vb}}" preserveAspectRatio="xMidYMid meet" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none"><path d="{{b.geo.hlD}}" style="fill: {{b.geo.hlFill}}; stroke: #313336; stroke-width: 1.8; stroke-linejoin: round; vector-effect: non-scaling-stroke"></path></svg></sc-if>
+</div>
+</div>
+<div style="position: absolute; top: 14px; left: 16px; right: 80px; display: flex; align-items: center; gap: 8px; z-index: 7; pointer-events: none">
+<sc-if value="{{b.geo.isDrill}}" hint-placeholder-val="{{ false }}"><button type="button" aria-label="Kembali ke peta Indonesia" title="Kembali ke peta Indonesia" onClick="{{b.geo.back}}" style="pointer-events: auto; flex: none; width: 40px; height: 40px; display: grid; place-items: center; background: #FFFFFF; border: 1px solid #E4E5E7; border-radius: 999px; color: #313336; cursor: pointer; box-shadow: 0 2px 6px rgba(49, 51, 54, 0.08)"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true" style="stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="m12 19-7-7 7-7"></path><path d="M19 12H5"></path></svg></button></sc-if>
+<span style="display: inline-flex; align-items: center; gap: 8px; min-width: 0; padding: 8px 14px; background: #FFFFFF; border: 1px solid #E4E5E7; border-radius: 999px; font-size: 14px; line-height: 22px; color: #313336; white-space: nowrap; overflow: hidden; text-overflow: ellipsis"><span style="width: 8px; height: 8px; border-radius: 50%; background: #16B3AC; flex: none"></span><strong style="font-weight: 700">{{b.geo.crumb}}</strong><span style="color: #62686F">{{b.geo.crumbSub}}</span></span>
+</div>
+<div style="position: absolute; top: 14px; right: 14px; display: flex; flex-direction: column; gap: 2px; padding: 4px; background: #E4E5E7; border-radius: 12px">
+<button type="button" aria-label="Perbesar peta" title="Perbesar" onClick="{{b.geo.zin}}" style="width: 40px; height: 40px; display: grid; place-items: center; background: #FAFDFF; border: 0; border-radius: 8px; color: #313336; cursor: pointer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true" style="stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round"><path d="M5 12h14"></path><path d="M12 5v14"></path></svg></button>
+<button type="button" aria-label="Perkecil peta" title="Perkecil" onClick="{{b.geo.zout}}" style="width: 40px; height: 40px; display: grid; place-items: center; background: #FAFDFF; border: 0; border-radius: 8px; color: #313336; cursor: pointer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true" style="stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round"><path d="M5 12h14"></path></svg></button>
+<button type="button" aria-label="Tampilkan seluruh peta" title="Tampilkan seluruh peta" onClick="{{b.geo.fit}}" style="width: 40px; height: 40px; display: grid; place-items: center; background: #FAFDFF; border: 0; border-radius: 8px; color: #313336; cursor: pointer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true" style="stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round"><path d="M3 8V5a2 2 0 0 1 2-2h3"></path><path d="M16 3h3a2 2 0 0 1 2 2v3"></path><path d="M21 16v3a2 2 0 0 1-2 2h-3"></path><path d="M8 21H5a2 2 0 0 1-2-2v-3"></path></svg></button>
+</div>
+<div style="position: absolute; top: 64px; left: 20px; right: 72px; bottom: 24px; pointer-events: none; z-index: 8">
+<sc-if value="{{b.geo.hasTip}}" hint-placeholder-val="{{ false }}">
+<div role="status" style="position: absolute; left: {{b.geo.tip.left}}; top: {{b.geo.tip.top}}; transform: translate({{b.geo.tip.tx}}, {{b.geo.tip.ty}}); width: 300px; background: #313336; color: #FFFFFF; border-radius: 10px; padding: 14px 16px; box-sizing: border-box; box-shadow: 0 10px 28px rgba(20, 19, 19, 0.22)">
+<div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 8px">
+<span style="display: flex; align-items: center; gap: 8px; min-width: 0"><span style="width: 10px; height: 10px; border-radius: 50%; background: {{b.geo.tip.dot}}; border: 1px solid rgba(255, 255, 255, 0.5); flex: none"></span><span style="font-size: 14px; line-height: 22px; font-weight: 600">{{b.geo.tip.name}}</span></span>
+<span style="font-size: 12px; line-height: 22px; color: #A6F0A5; white-space: nowrap">{{b.geo.tip.period}}</span>
+</div>
+<sc-if value="{{b.geo.tip.hasData}}" hint-placeholder-val="{{ true }}">
+<div style="margin: 4px 0 8px 18px"><strong style="font-size: 20px; line-height: 28px; font-weight: 700">{{b.geo.tip.value}}</strong> <small style="font-size: 12px; line-height: 18px; color: #CACCCF">{{b.geo.tip.unit}}</small></div>
+<sc-for list="{{b.geo.tip.rows}}" as="tr" hint-placeholder-count="3">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 3px 0; border-top: 1px solid rgba(255, 255, 255, 0.1)">
+<span style="font-size: 12px; line-height: 18px; color: #E4E5E7">{{tr.label}}</span>
+<strong style="font-size: 14px; line-height: 22px; font-weight: 700; white-space: nowrap; font-variant-numeric: tabular-nums">{{tr.value}}</strong>
+</div>
+</sc-for>
+</sc-if>
+<sc-if value="{{b.geo.tip.noData}}" hint-placeholder-val="{{ false }}">
+<div style="margin: 6px 0 0 18px"><strong style="display: block; font-size: 16px; line-height: 24px; font-weight: 700">{{b.geo.tip.status}}</strong><span style="font-size: 12px; line-height: 18px; color: #CACCCF">{{b.geo.tip.reason}}</span></div>
+</sc-if>
+<sc-if value="{{b.geo.tip.hasHint}}" hint-placeholder-val="{{ false }}"><div style="display: flex; align-items: center; gap: 6px; margin-top: 8px; padding-top: 8px; border-top: 1px solid rgba(255, 255, 255, 0.1); font-size: 12px; line-height: 18px; color: #A6F0A5">{{b.geo.tip.hint}}</div></sc-if>
+<sc-if value="{{b.geo.tip.above}}" hint-placeholder-val="{{ true }}"><span aria-hidden="true" style="position: absolute; top: 100%; left: {{b.geo.tip.arrowLeft}}; margin-left: -8px; width: 0; height: 0; border-left: 8px solid transparent; border-right: 8px solid transparent; border-top: 8px solid #313336"></span></sc-if>
+<sc-if value="{{b.geo.tip.below}}" hint-placeholder-val="{{ false }}"><span aria-hidden="true" style="position: absolute; bottom: 100%; left: {{b.geo.tip.arrowLeft}}; margin-left: -8px; width: 0; height: 0; border-left: 8px solid transparent; border-right: 8px solid transparent; border-bottom: 8px solid #313336"></span></sc-if>
+</div>
+</sc-if>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 24px; margin-top: 16px; font-size: 14px; line-height: 22px; color: #313336">
+<sc-for list="{{b.geo.legend}}" as="lgd" hint-placeholder-count="5"><span style="display: inline-flex; align-items: center; gap: 8px"><span style="width: 14px; height: 14px; border-radius: 50%; background: {{lgd.color}}; flex: none"></span>{{lgd.label}}</span></sc-for>
+</div>
+</div>
+</div>
+</section>
+</sc-if>
+
+<sc-if value="{{b.isGrid}}" hint-placeholder-val="{{ false }}">
+<div style="display: grid; grid-template-columns: {{b.cols}}; gap: 16px; margin-bottom: 16px">
+<sc-for list="{{b.panels}}" as="p" hint-placeholder-count="2">
+<section style="background: #FFFFFF; border: 1px solid #EBECEE; border-radius: 16px; padding: 24px; min-width: 0">
+<div style="display: flex; align-items: center; gap: 8px; margin-bottom: 20px">
+<h3 style="margin: 0; font-size: 16px; line-height: 20px; font-weight: 700">{{p.title}}</h3>
+<button type="button" onClick="{{p.calc}}" aria-label="Cara hitung {{p.title}}" title="Cara hitung" style="flex: none; width: 32px; height: 32px; display: grid; place-items: center; padding: 0; color: #62686F; background: transparent; border: 0; border-radius: 8px; cursor: pointer"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true" style="stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><circle cx="12" cy="12" r="10"></circle><path d="M12 16v-4"></path><path d="M12 8h.01"></path></svg></button>
+</div>
+
+<sc-if value="{{p.hasDonut}}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 24px 32px">
+<div style="position: relative; width: 220px; height: 220px; flex: none; margin: 0 auto">
+<svg viewBox="0 0 100 100" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%"><circle cx="50" cy="50" r="42" style="fill: none; stroke: #F1F2F3; stroke-width: 10"></circle></svg>
+<sc-for list="{{p.donut.segs}}" as="sg" hint-placeholder-count="0"><svg viewBox="0 0 100 100" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; transform: rotate(-90deg)"><circle cx="50" cy="50" r="42" style="fill: none; stroke: {{sg.color}}; stroke-width: 10; stroke-dasharray: {{sg.dash}}; stroke-dashoffset: {{sg.off}}"></circle></svg></sc-for>
+<div style="position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 0 44px">
+<span style="font-size: 14px; line-height: 20px; color: #313336">{{p.donut.centerLabel}}</span>
+<strong style="font-size: 26px; line-height: 34px; font-weight: 700; font-variant-numeric: tabular-nums">{{p.donut.centerValue}}</strong>
+</div>
+</div>
+<div style="flex: 1 1 240px; min-width: 0; display: grid; gap: 12px">
+<sc-for list="{{p.donut.legend}}" as="dl" hint-placeholder-count="3">
+<div style="display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 12px">
+<sc-if value="{{dl.selectable}}" hint-placeholder-val="{{ false }}"><button type="button" onClick="{{dl.pick}}" aria-pressed="{{dl.active}}" title="Terapkan filter {{dl.label}}" style="display: flex; align-items: center; gap: 10px; min-width: 0; min-height: 36px; padding: 0; font: inherit; font-size: 14px; line-height: 22px; font-weight: {{dl.fw}}; color: #313336; text-align: left; background: transparent; border: 0; cursor: pointer; text-decoration: underline; text-decoration-color: #CACCCF; text-underline-offset: 3px"><span style="width: 12px; height: 12px; border-radius: 50%; background: {{dl.color}}; flex: none"></span>{{dl.label}}</button></sc-if>
+<sc-if value="{{dl.plain}}" hint-placeholder-val="{{ true }}"><span style="display: flex; align-items: center; gap: 10px; min-width: 0; font-size: 14px; line-height: 22px"><span style="width: 12px; height: 12px; border-radius: 50%; background: {{dl.color}}; flex: none"></span>{{dl.label}}</span></sc-if>
+<span style="white-space: nowrap; text-align: right"><strong style="font-size: 18px; line-height: 26px; font-weight: 700; font-variant-numeric: tabular-nums">{{dl.value}}</strong> <small style="font-size: 14px; line-height: 22px; color: #62686F; font-weight: 600">{{dl.pct}}</small></span>
+</div>
+</sc-for>
+</div>
+</div>
+</sc-if>
+
+<sc-if value="{{p.hasFunnel}}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; flex-wrap: wrap; gap: 12px 48px; margin-bottom: 20px">
+<sc-for list="{{p.funnel.stats}}" as="sx" hint-placeholder-count="3">
+<div style="display: flex; flex-direction: column; min-width: 0">
+<span style="display: flex; align-items: center; gap: 8px; font-size: 14px; line-height: 22px"><sc-if value="{{sx.hasDot}}" hint-placeholder-val="{{ false }}"><span style="width: 12px; height: 12px; border-radius: 50%; background: {{sx.color}}; flex: none"></span></sc-if>{{sx.label}}</span>
+<strong style="font-size: 20px; line-height: 28px; font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap">{{sx.value}} <small style="font-size: 14px; line-height: 22px; color: #62686F; font-weight: 600">{{sx.pct}}</small></strong>
+</div>
+</sc-for>
+</div>
+<div role="img" aria-label="Sudah ada tindakan {{p.funnel.sudahLabel}}, belum ada tindakan {{p.funnel.belumLabel}}" style="display: flex; height: 40px; border-radius: 8px; overflow: hidden; background: #F1F2F3">
+<span style="width: {{p.funnel.sudahW}}; background: #128F8A; color: #FFFFFF; display: flex; align-items: center; padding-left: 12px; font-size: 14px; line-height: 22px; font-weight: 700; white-space: nowrap; overflow: hidden; box-sizing: border-box">{{p.funnel.sudahLabel}}</span>
+<span style="width: {{p.funnel.belumW}}; background: #EEBB04; color: #313336; display: flex; align-items: center; padding-left: 12px; font-size: 14px; line-height: 22px; font-weight: 700; white-space: nowrap; overflow: hidden; box-sizing: border-box">{{p.funnel.belumLabel}}</span>
+</div>
+<div aria-hidden="true" style="width: {{p.funnel.sudahW}}; height: 16px; margin-top: 6px; border: 2px solid #128F8A; border-top: 0; border-radius: 0 0 8px 8px; box-sizing: border-box"></div>
+<div aria-hidden="true" style="width: {{p.funnel.sudahW}}; display: flex; justify-content: center"><span style="width: 2px; height: 16px; background: #128F8A"></span></div>
+<div style="background: #EFFBFB; border: 1px solid #B8EDEA; border-radius: 12px; padding: 20px">
+<strong style="display: block; font-size: 14px; line-height: 22px; font-weight: 700; margin-bottom: 12px">{{p.funnel.head}}</strong>
+<div style="display: flex; flex-direction: column; margin-bottom: 16px">
+<span style="font-size: 14px; line-height: 22px">Total Tindakan</span>
+<strong style="font-size: 20px; line-height: 28px; font-weight: 700; font-variant-numeric: tabular-nums">{{p.funnel.txTotal}}</strong>
+</div>
+<div style="display: grid; gap: 4px">
+<sc-for list="{{p.funnel.rows}}" as="fr" hint-placeholder-count="4">
+<div style="display: grid; grid-template-columns: minmax(120px, 180px) minmax(40px, 1fr) 96px 56px; align-items: center; gap: 14px; min-height: 38px">
+<span style="font-size: 14px; line-height: 22px; min-width: 0">{{fr.label}}</span>
+<span style="display: block; height: 20px"><span style="display: block; height: 100%; width: {{fr.width}}; background: #16B3AC; border-radius: 4px"></span></span>
+<span style="text-align: right; font-size: 14px; line-height: 22px; color: #62686F; font-variant-numeric: tabular-nums; white-space: nowrap">{{fr.value}}</span>
+<strong style="text-align: right; font-size: 14px; line-height: 22px; font-weight: 700; font-variant-numeric: tabular-nums">{{fr.pct}}</strong>
+</div>
+</sc-for>
+</div>
+<p style="margin: 12px 0 0; font-size: 12px; line-height: 18px; color: #62686F">{{p.funnel.note}}</p>
+</div>
+</sc-if>
+
+<sc-if value="{{p.hasPie}}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 24px 32px">
+<div style="position: relative; width: 240px; height: 240px; flex: none; margin: 0 auto">
+<sc-if value="{{p.pie.empty}}" hint-placeholder-val="{{ false }}"><svg viewBox="0 0 100 100" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%"><circle cx="50" cy="50" r="48" style="fill: #F1F2F3"></circle></svg></sc-if>
+<sc-for list="{{p.pie.slices}}" as="sl" hint-placeholder-count="0"><svg viewBox="0 0 100 100" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible"><path d="{{sl.d}}" style="fill: {{sl.color}}; stroke: #FFFFFF; stroke-width: 0.6; stroke-linejoin: round"></path></svg></sc-for>
+</div>
+<div style="flex: 1 1 260px; min-width: 0">
+<span style="display: block; font-size: 14px; line-height: 22px">{{p.pie.totalLabel}}</span>
+<strong style="display: block; font-size: 28px; line-height: 36px; font-weight: 700; font-variant-numeric: tabular-nums; margin-bottom: 16px">{{p.pie.total}}</strong>
+<div style="display: grid; gap: 12px">
+<sc-for list="{{p.pie.legend}}" as="dl" hint-placeholder-count="4">
+<div style="display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 12px">
+<span style="display: flex; align-items: center; gap: 10px; min-width: 0; font-size: 14px; line-height: 22px"><span style="width: 12px; height: 12px; border-radius: 50%; background: {{dl.color}}; flex: none"></span>{{dl.label}}</span>
+<span style="white-space: nowrap; text-align: right"><strong style="font-size: 18px; line-height: 26px; font-weight: 700; font-variant-numeric: tabular-nums">{{dl.value}}</strong> <small style="font-size: 14px; line-height: 22px; color: #62686F; font-weight: 600">{{dl.pct}}</small></span>
+</div>
+</sc-for>
+</div>
+</div>
+</div>
+</sc-if>
+
+<sc-if value="{{p.hasBars}}" hint-placeholder-val="{{ false }}">
+<div style="display: grid; gap: 4px">
+<sc-for list="{{p.bars}}" as="br" hint-placeholder-count="10">
+<div title="{{br.title}}" style="display: grid; grid-template-columns: {{p.barCols}}; align-items: center; gap: 14px; min-height: 38px">
+<sc-if value="{{br.selectable}}" hint-placeholder-val="{{ false }}"><button type="button" onClick="{{br.pick}}" title="Terapkan filter {{br.label}}" style="justify-self: {{p.barJustify}}; font: inherit; font-size: 14px; line-height: 22px; text-align: {{p.barAlign}}; padding: 4px 0; color: #313336; background: transparent; border: 0; cursor: pointer; min-width: 0; text-decoration: underline; text-decoration-color: #CACCCF; text-underline-offset: 3px">{{br.label}}</button></sc-if>
+<sc-if value="{{br.plain}}" hint-placeholder-val="{{ true }}"><span style="font-size: 14px; line-height: 22px; min-width: 0; text-align: {{p.barAlign}}">{{br.label}}</span></sc-if>
+<span style="display: block; height: 20px"><span style="display: block; height: 100%; width: {{br.width}}; background: #16B3AC; border-radius: 4px"></span></span>
+<strong style="text-align: right; font-size: 14px; line-height: 22px; font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap">{{br.value}}</strong>
+</div>
+</sc-for>
+<sc-if value="{{p.noBars}}" hint-placeholder-val="{{ false }}"><div style="padding: 16px 0; color: #62686F">Belum ada data pada filter ini.</div></sc-if>
+</div>
+</sc-if>
+
+<sc-if value="{{p.hasStack}}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; flex-wrap: wrap; gap: 12px 32px; margin-bottom: 24px">
+<sc-for list="{{p.stack.stats}}" as="sx" hint-placeholder-count="4">
+<div style="display: flex; flex-direction: column; min-width: 0">
+<span style="display: flex; align-items: center; gap: 6px; font-size: 14px; line-height: 22px"><sc-if value="{{sx.hasDot}}" hint-placeholder-val="{{ false }}"><span style="width: 10px; height: 10px; border-radius: 50%; background: {{sx.color}}; flex: none"></span></sc-if>{{sx.label}}</span>
+<strong style="font-size: 18px; line-height: 26px; font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap">{{sx.value}} <small style="font-size: 14px; line-height: 22px; color: #62686F; font-weight: 600">{{sx.pct}}</small></strong>
+</div>
+</sc-for>
+</div>
+<div style="display: flex">
+<div aria-hidden="true" style="position: relative; width: 48px; height: 240px; flex: none">
+<sc-for list="{{p.stack.ticks}}" as="tk" hint-placeholder-count="5"><span style="position: absolute; right: 10px; top: {{tk.top}}; transform: translateY(-50%); font-size: 12px; line-height: 18px; color: #62686F">{{tk.label}}</span></sc-for>
+</div>
+<div style="position: relative; flex: 1; min-width: 0; height: 240px">
+<sc-for list="{{p.stack.ticks}}" as="tk" hint-placeholder-count="5"><span aria-hidden="true" style="position: absolute; left: 0; right: 0; top: {{tk.top}}; border-top: 1px solid #E4E5E7"></span></sc-for>
+<div style="position: absolute; inset: 0; display: flex">
+<sc-for list="{{p.stack.cols}}" as="sc" hint-placeholder-count="4">
+<div style="position: relative; flex: 1; min-width: 0; display: flex; justify-content: center; background: {{sc.bg}}">
+<div aria-hidden="true" style="width: 48px; height: 100%; display: flex; flex-direction: column-reverse; border-radius: 4px 4px 0 0; overflow: hidden">
+<sc-for list="{{sc.segs}}" as="sg" hint-placeholder-count="3"><span style="display: block; flex: none; height: {{sg.h}}; background: {{sg.color}}"></span></sc-for>
+</div>
+<button type="button" aria-label="{{sc.aria}}" onMouseEnter="{{sc.enter}}" onFocus="{{sc.enter}}" onMouseLeave="{{sc.leave}}" onBlur="{{sc.leave}}" style="position: absolute; inset: 0; padding: 0; background: transparent; border: 0; cursor: pointer"></button>
+</div>
+</sc-for>
+</div>
+<sc-if value="{{p.stack.hasTip}}" hint-placeholder-val="{{ false }}">
+<div role="status" style="position: absolute; left: {{p.stack.tip.left}}; top: 8px; transform: translateX({{p.stack.tip.tx}}); width: 300px; max-width: 80vw; background: #313336; color: #FFFFFF; border-radius: 10px; padding: 12px 16px; box-sizing: border-box; box-shadow: 0 10px 28px rgba(20, 19, 19, 0.22); pointer-events: none; z-index: 5">
+<div style="display: flex; justify-content: space-between; gap: 8px; font-size: 12px; line-height: 18px"><span style="color: #FFFFFF">{{p.stack.tip.title}}</span><span style="color: #A6F0A5">{{p.stack.tip.period}}</span></div>
+<strong style="display: block; font-size: 20px; line-height: 28px; font-weight: 700; margin: 2px 0 6px">{{p.stack.tip.value}}</strong>
+<sc-for list="{{p.stack.tip.rows}}" as="tr" hint-placeholder-count="3">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 3px 0">
+<span style="display: inline-flex; align-items: center; gap: 8px; font-size: 14px; line-height: 20px; color: #E4E5E7"><span style="width: 10px; height: 10px; border-radius: 50%; background: {{tr.color}}; flex: none"></span>{{tr.label}}</span>
+<strong style="font-size: 14px; line-height: 22px; font-weight: 700; white-space: nowrap; font-variant-numeric: tabular-nums">{{tr.value}}</strong>
+</div>
+</sc-for>
+</div>
+</sc-if>
+</div>
+</div>
+<div aria-hidden="true" style="display: flex; margin: 10px 0 0 48px">
+<sc-for list="{{p.stack.cols}}" as="sc" hint-placeholder-count="4"><span style="flex: 1; min-width: 0; text-align: center; font-size: 12px; line-height: 18px">{{sc.label}}</span></sc-for>
+</div>
+</sc-if>
+
+</section>
+</sc-for>
+</div>
+</sc-if>
+
+</sc-for>
+</sc-if>
+
+<sc-if value="{{isCalc}}" hint-placeholder-val="{{ false }}">
+<section style="background: #FFFFFF; border: 1px solid #EBECEE; border-radius: 16px; padding: 24px; margin-top: 24px">
+<div style="display: flex; align-items: center; gap: 12px">
+<span aria-hidden="true" style="width: 6px; height: 28px; border-radius: 3px; background: #16B3AC; flex: none"></span>
+<h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 700">Parameter Pembangkit Data Dummy</h2>
+</div>
+<p style="margin: 8px 0 0; color: #62686F">Data dibangkitkan di peramban dengan fungsi acak deterministik, sehingga angkanya selalu sama setiap prototipe dibuka. Setiap baris data mewakili satu kasus kanker yang dilaporkan fasyankes.</p>
+<div style="overflow-x: auto; margin-top: 16px; border: 1px solid #E4E5E7; border-radius: 12px">
+<div role="table" aria-label="Parameter data dummy" style="min-width: 820px">
+<div role="row" style="display: grid; grid-template-columns: 220px 300px minmax(0, 1fr); gap: 16px; padding: 10px 16px; background: #F1F2F3; font-weight: 600">
+<span role="columnheader">Parameter</span><span role="columnheader">Nilai</span><span role="columnheader">Keterangan</span>
+</div>
+<sc-for list="{{gen}}" as="g" hint-placeholder-count="10">
+<div role="row" style="display: grid; grid-template-columns: 220px 300px minmax(0, 1fr); gap: 16px; padding: 10px 16px; border-top: 1px solid #E4E5E7">
+<span role="cell" style="font-weight: 600">{{g.p}}</span><span role="cell" style="font-variant-numeric: tabular-nums">{{g.v}}</span><span role="cell" style="color: #62686F">{{g.d}}</span>
+</div>
+</sc-for>
+</div>
+</div>
+</section>
+
+<section style="background: #FFFFFF; border: 1px solid #EBECEE; border-radius: 16px; padding: 24px; margin-top: 16px">
+<div style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap">
+<span aria-hidden="true" style="width: 6px; height: 28px; border-radius: 3px; background: #16B3AC; flex: none"></span>
+<h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 700">Rumus dan Hasil Perhitungan</h2>
+<span style="margin-left: auto; padding: 4px 12px; background: #E1FBFA; color: #0D6B67; border-radius: 999px; font-size: 12px; line-height: 18px; font-weight: 600">{{calcScope}}</span>
+</div>
+<p style="margin: 8px 0 0; color: #62686F">Nilai di tabel ini mengikuti perspektif dan filter aktif di atas. Ikon informasi pada setiap grafik di tab Dashboard membuka perhitungan yang sama.</p>
+<div style="overflow-x: auto; margin-top: 16px; border: 1px solid #E4E5E7; border-radius: 12px">
+<div role="table" aria-label="Rumus indikator" style="min-width: 1000px">
+<div role="row" style="display: grid; grid-template-columns: 220px minmax(0, 1.1fr) minmax(0, 1.5fr) 130px; gap: 16px; padding: 10px 16px; background: #F1F2F3; font-weight: 600">
+<span role="columnheader">Indikator</span><span role="columnheader">Rumus</span><span role="columnheader">Komponen perhitungan</span><span role="columnheader" style="text-align: right">Hasil</span>
+</div>
+<sc-for list="{{defs}}" as="d" hint-placeholder-count="12">
+<div role="row" style="display: grid; grid-template-columns: 220px minmax(0, 1.1fr) minmax(0, 1.5fr) 130px; gap: 16px; padding: 12px 16px; border-top: 1px solid #E4E5E7; align-items: start">
+<span role="cell" style="display: flex; flex-direction: column"><small style="font-size: 12px; line-height: 18px; color: #0D6B67; font-weight: 600">{{d.group}}</small><strong style="font-weight: 700">{{d.title}}</strong></span>
+<span role="cell">{{d.formula}}</span>
+<span role="cell" style="display: grid; gap: 2px">
+<sc-for list="{{d.rows}}" as="dr" hint-placeholder-count="3"><span style="display: flex; justify-content: space-between; gap: 12px"><span style="color: #62686F">{{dr.label}}</span><strong style="font-weight: 600; font-variant-numeric: tabular-nums; text-align: right">{{dr.value}}</strong></span></sc-for>
+</span>
+<strong role="cell" style="text-align: right; font-size: 16px; line-height: 24px; font-weight: 700; font-variant-numeric: tabular-nums">{{d.result}}</strong>
+</div>
+</sc-for>
+</div>
+</div>
+</section>
+
+<section style="background: #FFFFFF; border: 1px solid #EBECEE; border-radius: 16px; padding: 24px; margin-top: 16px">
+<div style="display: flex; align-items: center; gap: 12px">
+<span aria-hidden="true" style="width: 6px; height: 28px; border-radius: 3px; background: #16B3AC; flex: none"></span>
+<h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 700">Cek Konsistensi Data</h2>
+</div>
+<p style="margin: 8px 0 16px; color: #62686F">Setiap total di dashboard harus sama dengan jumlah rinciannya. Pemeriksaan ini dihitung ulang setiap filter berubah.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 420px), 1fr)); gap: 8px">
+<sc-for list="{{checks}}" as="ck" hint-placeholder-count="10">
+<div style="display: flex; align-items: center; gap: 12px; padding: 12px 14px; border: 1px solid #E4E5E7; border-radius: 10px">
+<span aria-hidden="true" style="flex: none; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; background: {{ck.iconBg}}; color: {{ck.iconFg}}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round"><path d="M20 6 9 17l-5-5"></path></svg></span>
+<span style="flex: 1; min-width: 0; display: flex; flex-direction: column">
+<strong style="font-weight: 600">{{ck.label}}</strong>
+<span style="font-size: 12px; line-height: 18px; color: #62686F; font-variant-numeric: tabular-nums">{{ck.detail}}</span>
+</span>
+<span style="padding: 2px 10px; border-radius: 999px; background: {{ck.pillBg}}; color: {{ck.pillFg}}; font-size: 12px; line-height: 18px; font-weight: 700; white-space: nowrap">{{ck.status}}</span>
+</div>
+</sc-for>
+</div>
+</section>
+</sc-if>
+
+</sc-if>
+</div>
+
+<sc-if value="{{ready}}" hint-placeholder-val="{{ true }}">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding-top: 16px">
+<p style="margin: 0; font-size: 14px; line-height: 20px; color: #737373; text-transform: uppercase">Update versi dashboard terakhir : 22 Des 2026</p>
+<div style="display: flex; gap: 8px; flex-wrap: wrap">
+<button type="button" onClick="{{foot.pick}}" style="height: 38px; padding: 0 16px; font: inherit; font-size: 14px; line-height: 20px; font-weight: 600; color: #00B1A9; background: transparent; border: 0; border-radius: 8px; cursor: pointer; text-decoration: underline; text-underline-offset: 3px">{{foot.label}}</button>
+<button type="button" style="display: inline-flex; align-items: center; gap: 8px; height: 38px; padding: 0 16px; font: inherit; font-size: 14px; line-height: 20px; font-weight: 600; color: #00B1A9; background: #FFFFFF; border: 1px solid #00B1A9; border-radius: 8px; cursor: pointer"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true" style="stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path><path d="M12 7v4"></path><path d="M12 14h.01"></path></svg>Laporkan</button>
+</div>
+</div>
+
+<section style="margin-top: 20px; padding: 32px; border: 1px solid #D6D6D6; border-radius: 12px">
+<h2 style="margin: 0; font-size: 24px; line-height: 32px; font-weight: 700; color: #313336">Penjelasan</h2>
+<p style="margin: 12px 0 0; max-width: 842px; font-size: 16px; line-height: 24px; color: #424242">Dashboard ini memantau kasus kanker yang dilaporkan fasyankes ke SATUSEHAT: sebaran kasus, diagnosis, tindakan yang diberikan, dan luaran klinis pasien. Data dapat dilihat berdasarkan lokasi fasyankes atau domisili pasien, dan disaring menurut periode, wilayah, fasyankes, jenis kanker, gender, serta kategori usia.</p>
+</section>
+
+<div style="margin-top: 24px">
+<sc-for list="{{faqs}}" as="q" hint-placeholder-count="3">
+<div style="border-bottom: 1px solid #E5E5E5">
+<button type="button" aria-expanded="{{q.open}}" onClick="{{q.toggle}}" style="width: 100%; min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 0; font: inherit; font-size: 18px; line-height: 28px; font-weight: 600; color: #313336; text-align: left; background: transparent; border: 0; cursor: pointer">
+{{q.q}}
+<sc-if value="{{q.closed}}" hint-placeholder-val="{{ true }}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#737373" aria-hidden="true" style="stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex: none"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg></sc-if>
+<sc-if value="{{q.open}}" hint-placeholder-val="{{ false }}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#737373" aria-hidden="true" style="stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex: none"><path d="M5 12h14"></path></svg></sc-if>
+</button>
+<sc-if value="{{q.open}}" hint-placeholder-val="{{ false }}"><p style="margin: 0 0 20px; max-width: 900px; font-size: 16px; line-height: 24px; color: #424242">{{q.a}}</p></sc-if>
+</div>
+</sc-for>
+</div>
+
+</sc-if>
+</main>
+
+<footer style="background: #006A65; color: #FFFFFF">
+<div style="max-width: 1280px; margin: 0 auto; padding: 40px 20px 36px; box-sizing: border-box">
+<div style="display: flex; justify-content: space-between; gap: 32px; flex-wrap: wrap">
+<img src="/_blob/ac99b21b21b3d0a545def53b17c1f1c6" alt="Kementerian Kesehatan Republik Indonesia" style="width: 258px; height: auto; display: block">
+<address style="font-style: normal; max-width: 400px">
+<h2 style="margin: 0 0 8px; font-size: 24px; line-height: 32px; font-weight: 400">Kontak</h2>
+<p style="margin: 0; font-size: 16px; line-height: 24px">Jalan H.R. Rasuna Said Blok X.5 Kav. 4-9 Jakarta Selatan 12950 DKI Jakarta, Indonesia</p>
+<p style="margin: 0; font-size: 16px; line-height: 24px">helpdesk@kemkes.go.id</p>
+<p style="margin: 0; font-size: 16px; line-height: 24px">www.kemkes.go.id</p>
+</address>
+</div>
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 16px 24px; flex-wrap: wrap; margin-top: 32px">
+<small style="font-size: 14px; line-height: 20px">© Kementerian Kesehatan RI</small>
+<nav aria-label="Tautan footer" style="display: flex; align-items: center; flex-wrap: wrap; font-size: 16px; line-height: 24px; font-weight: 600">
+<a href="#" style="color: #FFFFFF; text-decoration: none; padding: 0 14px">Dashboard</a><span aria-hidden="true" style="width: 1px; height: 24px; background: rgba(255, 255, 255, 0.3)"></span>
+<a href="#" style="color: #FFFFFF; text-decoration: none; padding: 0 14px">Dataset</a><span aria-hidden="true" style="width: 1px; height: 24px; background: rgba(255, 255, 255, 0.3)"></span>
+<a href="#" style="color: #FFFFFF; text-decoration: none; padding: 0 14px">Ketentuan umum &amp; Kebijakan Privasi</a><span aria-hidden="true" style="width: 1px; height: 24px; background: rgba(255, 255, 255, 0.3)"></span>
+<a href="#" style="color: #FFFFFF; text-decoration: none; padding: 0 14px">FAQ</a><span aria-hidden="true" style="width: 1px; height: 24px; background: rgba(255, 255, 255, 0.3)"></span>
+<a href="#" style="color: #FFFFFF; text-decoration: none; padding: 0 14px">Request Data</a>
+</nav>
+<div style="display: flex; gap: 8px">
+<a href="#" aria-label="Facebook" style="width: 36px; height: 36px; display: grid; place-items: center; color: #FFFFFF"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" style="fill: currentColor"><path d="M12 2a10 10 0 0 0-1.56 19.88v-7H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.88h-2.34v7A10 10 0 0 0 12 2z"></path></svg></a>
+<a href="#" aria-label="Twitter" style="width: 36px; height: 36px; display: grid; place-items: center; color: #FFFFFF"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" style="fill: currentColor"><path d="M22 5.9c-.74.33-1.53.55-2.36.65a4.12 4.12 0 0 0 1.8-2.27c-.8.47-1.68.81-2.61 1a4.1 4.1 0 0 0-7 3.74A11.65 11.65 0 0 1 3.4 4.73a4.1 4.1 0 0 0 1.27 5.48 4.07 4.07 0 0 1-1.86-.51v.05a4.1 4.1 0 0 0 3.29 4.02 4.1 4.1 0 0 1-1.85.07 4.1 4.1 0 0 0 3.83 2.85A8.23 8.23 0 0 1 2 18.43a11.6 11.6 0 0 0 6.29 1.84c7.55 0 11.67-6.25 11.67-11.67l-.01-.53A8.3 8.3 0 0 0 22 5.9z"></path></svg></a>
+</div>
+</div>
+</div>
+</footer>
+
+<sc-if value="{{hasCalc}}" hint-placeholder-val="{{ false }}">
+<div style="position: fixed; inset: 0; z-index: 60; background: rgba(20, 19, 19, 0.45); display: grid; place-items: center; padding: 16px; box-sizing: border-box">
+<button type="button" aria-label="Tutup dialog" onClick="{{closeCalc}}" style="position: absolute; inset: 0; background: transparent; border: 0; cursor: default"></button>
+<div role="dialog" aria-modal="true" aria-label="{{cd.title}}" style="position: relative; width: min(640px, 100%); max-height: calc(100vh - 32px); overflow-y: auto; background: #FFFFFF; border-radius: 16px; padding: 24px; box-sizing: border-box; box-shadow: 0 24px 64px rgba(20, 19, 19, 0.28)">
+<div style="display: flex; align-items: flex-start; gap: 12px">
+<div style="flex: 1; min-width: 0">
+<span style="font-size: 12px; line-height: 18px; font-weight: 600; color: #0D6B67">{{cd.group}} · Cara hitung</span>
+<h2 style="margin: 2px 0 0; font-size: 20px; line-height: 28px; font-weight: 700">{{cd.title}}</h2>
+</div>
+<button type="button" aria-label="Tutup" onClick="{{closeCalc}}" style="flex: none; width: 40px; height: 40px; display: grid; place-items: center; padding: 0; color: #313336; background: #F1F2F3; border: 0; border-radius: 8px; cursor: pointer"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true" style="stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></button>
+</div>
+<p style="margin: 12px 0 0">{{cd.def}}</p>
+<div style="margin-top: 16px; padding: 12px 16px; background: #F1F2F3; border-radius: 8px">
+<span style="display: block; font-size: 12px; line-height: 18px; color: #62686F">Rumus</span>
+<strong style="display: block; font-size: 16px; line-height: 24px; font-weight: 700">{{cd.formula}}</strong>
+</div>
+<div style="margin-top: 16px; display: grid">
+<sc-for list="{{cd.rows}}" as="dr" hint-placeholder-count="3">
+<div style="display: flex; justify-content: space-between; gap: 16px; padding: 8px 0; border-top: 1px solid #E4E5E7">
+<span style="color: #62686F">{{dr.label}}</span>
+<strong style="font-weight: 700; font-variant-numeric: tabular-nums; text-align: right">{{dr.value}}</strong>
+</div>
+</sc-for>
+</div>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-top: 8px; padding: 12px 16px; background: #E1FBFA; border-radius: 8px">
+<span style="font-weight: 600; color: #0D6B67">Hasil</span>
+<strong style="font-size: 20px; line-height: 28px; font-weight: 700; font-variant-numeric: tabular-nums">{{cd.result}}</strong>
+</div>
+<p style="margin: 12px 0 0; font-size: 12px; line-height: 18px; color: #62686F">Dihitung dari data simulasi dengan filter aktif: {{calcScope}}.</p>
+<div style="display: flex; justify-content: flex-end; flex-wrap: wrap; gap: 8px; margin-top: 20px">
+<button type="button" onClick="{{goCalc}}" style="height: 44px; padding: 0 16px; font: inherit; font-size: 14px; line-height: 22px; font-weight: 600; color: #16B3AC; background: #FFFFFF; border: 1px solid #16B3AC; border-radius: 8px; cursor: pointer">Lihat Semua Rumus</button>
+<button type="button" onClick="{{closeCalc}}" style="height: 44px; padding: 0 20px; font: inherit; font-size: 14px; line-height: 22px; font-weight: 600; color: #FFFFFF; background: #16B3AC; border: 0; border-radius: 8px; cursor: pointer">Tutup</button>
+</div>
+</div>
+</div>
+</sc-if>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"startTab":{"editor":"enum","options":["Dashboard","Perhitungan"],"default":"Dashboard"},"$preview":{"width":1440,"height":6600}}'>
+class Component extends DCLogic {
+  state = { tab: null, persp: 'fasyankes', f: null, dd: null, q: '', hov: {}, geo: {}, calc: null };
+
+  componentDidMount() {
+    const self = this;
+    // Filter sticky (seperti dashboard stroke): saat panel Filter Data sudah tergulir lewat, tampilkan ringkasan filter satu baris di atas.
+    if (!this._onScroll) {
+      this._onScroll = function () {
+        let el = null; try { el = document.querySelector('[data-filter-anchor]'); } catch (err) { el = null; }
+        if (!el) return;
+        const past = el.getBoundingClientRect().bottom < 0;
+        const st = self.state || {};
+        if (past !== !!st.fSticky) self.setState(past ? { fSticky: true } : { fSticky: false, fFloat: false });
+      };
+      try { document.addEventListener('scroll', this._onScroll, true); window.addEventListener('resize', this._onScroll); } catch (err) { /* ignore */ }
+      // Chip filter bisa digeser horizontal dengan roda mouse.
+      this._onChipWheel = function (ev) {
+        const el = ev.target && ev.target.closest ? ev.target.closest('[data-chip-scroll]') : null;
+        if (!el || el.scrollWidth <= el.clientWidth || Math.abs(ev.deltaX) > Math.abs(ev.deltaY)) return;
+        const max = el.scrollWidth - el.clientWidth;
+        if ((ev.deltaY < 0 && el.scrollLeft <= 0) || (ev.deltaY > 0 && el.scrollLeft >= max - 1)) return;
+        el.scrollLeft += ev.deltaY; ev.preventDefault();
+      };
+      try { document.addEventListener('wheel', this._onChipWheel, { capture: true, passive: false }); } catch (err) { /* ignore */ }
+    }
+    try {
+      if (!this._regs) {
+        fetch('/_blob/2991f03aa64ceaef2f39745a734b2c80')
+          .then(function (r) { return r.json(); })
+          .then(function (j) { self._regs = j; self._lib = null; self._memo = null; self.forceUpdate(); })
+          .catch(function () { self._regsErr = true; self.forceUpdate(); });
+      }
+      if (!this._map) {
+        fetch('/_blob/3b1dd807a650f3efff7ad020eba567d1')
+          .then(function (r) { return r.json(); })
+          .then(function (j) { self._map = j; self.forceUpdate(); })
+          .catch(function () { self._mapErr = true; self.forceUpdate(); });
+      }
+    } catch (err) { this._regsErr = true; }
+  }
+
+  U() {
+    if (this._u) return this._u;
+    const num = function (v, d) {
+      if (v === null || v === undefined || !isFinite(v)) return '—';
+      d = d || 0;
+      const parts = Math.abs(v).toFixed(d).split('.');
+      const int = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+      return (v < 0 && Math.abs(v) >= Math.pow(10, -d) / 2 ? '−' : '') + int + (d ? ',' + parts[1] : '');
+    };
+    const pct = function (a, b, d) { return b ? num(a / b * 100, d === undefined ? 1 : d) + '%' : '—'; };
+    const MN = ['Jan', 'Feb', 'Mar', 'Apr', 'Mei', 'Jun', 'Jul', 'Agt', 'Sep', 'Okt', 'Nov', 'Des'];
+    const ml = function (m) { return MN[((m % 12) + 12) % 12] + ' ' + (2024 + Math.floor(m / 12)); };
+    const range = function (s, e) {
+      if (s === e) return ml(s);
+      return Math.floor(s / 12) === Math.floor(e / 12) ? MN[s % 12] + ' – ' + ml(e) : ml(s) + ' – ' + ml(e);
+    };
+    this._u = { num: num, pct: pct, MN: MN, ml: ml, range: range };
+    return this._u;
+  }
+
+  L() {
+    if (this._lib) return this._lib;
+    const REGS = this._regs;
+    if (!REGS) return null;
+    const rnd = function (n, s) { const x = Math.sin(n * 127.1 + s * 311.7) * 43758.5453; return x - Math.floor(x); };
+    const strHash = function (s) { let x = 7; for (let k = 0; k < s.length; k++) x = (x * 31 + s.charCodeAt(k)) % 100003; return x; };
+    const hr = function (id, s) { return Math.abs(Math.sin(strHash(id) * s) * 43758.5453) % 1; };
+    // Bobot ≈ jumlah penduduk (juta jiwa), dipakai untuk menyebar domisili pasien.
+    const PROV_W = {"Aceh":5.3,"Bali":4.3,"Banten":12,"Bengkulu":2,"DI Yogyakarta":3.7,"DKI Jakarta":10.6,"Gorontalo":1.2,"Jambi":3.5,"Jawa Barat":48,"Jawa Tengah":37,"Jawa Timur":41,"Kalimantan Barat":5.4,"Kalimantan Selatan":4.1,"Kalimantan Tengah":2.7,"Kalimantan Timur":3.8,"Kalimantan Utara":0.7,"Kepulauan Bangka Belitung":1.5,"Kepulauan Riau":2.1,"Lampung":9,"Maluku":1.8,"Maluku Utara":1.3,"Nusa Tenggara Barat":5.3,"Nusa Tenggara Timur":5.3,"Papua":1,"Papua Barat":0.6,"Papua Barat Daya":0.6,"Papua Pegunungan":1.4,"Papua Selatan":0.5,"Papua Tengah":1.4,"Riau":6.4,"Sulawesi Barat":1.4,"Sulawesi Selatan":9.1,"Sulawesi Tengah":3,"Sulawesi Tenggara":2.6,"Sulawesi Utara":2.6,"Sumatera Barat":5.5,"Sumatera Selatan":8.5,"Sumatera Utara":15};
+    const PROVINCES = Object.keys(REGS).sort(function (a, b) { return a.localeCompare(b, 'id'); });
+    const regProv = {};
+    PROVINCES.forEach(function (p) { REGS[p].forEach(function (r) { regProv[r] = p; }); });
+    const regName = function (id) {
+      if (!id || id === 'all') return '—';
+      if (id === 'Kepulauan_Seribu') return 'Kab. Adm. Kepulauan Seribu';
+      const n = id.replace(/^Kabupaten_/, '').replace(/_/g, ' ');
+      return /^Kota /.test(n) ? n : 'Kab. ' + n;
+    };
+    const REGS_SORTED = {};
+    PROVINCES.forEach(function (p) { REGS_SORTED[p] = REGS[p].slice().sort(function (a, b) { return regName(a).localeCompare(regName(b), 'id'); }); });
+    const ALL_REGS = Object.keys(regProv).sort(function (a, b) { return regName(a).localeCompare(regName(b), 'id'); });
+
+    // Fasyankes: 10 RS rujukan nasional + 1–4 fasyankes per kab/kota (±5% kab/kota tanpa fasyankes pelapor).
+    const NATIONAL = [
+      { id: 'n1', name: 'RS Kanker Dharmais', reg: 'Kota_Jakarta_Barat' },
+      { id: 'n2', name: 'RSUPN Dr. Cipto Mangunkusumo', reg: 'Kota_Jakarta_Pusat' },
+      { id: 'n3', name: 'RSUP Dr. Hasan Sadikin', reg: 'Kota_Bandung' },
+      { id: 'n4', name: 'RSUD Dr. Soetomo', reg: 'Kota_Surabaya' },
+      { id: 'n5', name: 'RSUP Dr. Sardjito', reg: 'Sleman' },
+      { id: 'n6', name: 'RSUP Dr. Kariadi', reg: 'Kota_Semarang' },
+      { id: 'n7', name: 'RSUP H. Adam Malik', reg: 'Kota_Medan' },
+      { id: 'n8', name: 'RSUP Dr. Wahidin Sudirohusodo', reg: 'Kota_Makassar' },
+      { id: 'n9', name: 'RSUP Prof. Dr. I.G.N.G. Ngoerah', reg: 'Kota_Denpasar' },
+      { id: 'n10', name: 'RSUP Dr. M. Djamil', reg: 'Kota_Padang' }
+    ];
+    const CAP = { 'DKI Jakarta': 'Kota_Jakarta_Pusat', 'Jawa Barat': 'Kota_Bandung', 'Jawa Tengah': 'Kota_Semarang', 'Jawa Timur': 'Kota_Surabaya', 'DI Yogyakarta': 'Kota_Yogyakarta', 'Banten': 'Kota_Serang', 'Sumatera Utara': 'Kota_Medan', 'Sumatera Barat': 'Kota_Padang', 'Sulawesi Selatan': 'Kota_Makassar', 'Bali': 'Kota_Denpasar' };
+    const natReg = {};
+    NATIONAL.forEach(function (h) { natReg[h.reg] = true; });
+    const facilities = [], facById = {}, regFac = {};
+    const addFac = function (fa) { facilities.push(fa); facById[fa.id] = fa; (regFac[fa.reg] = regFac[fa.reg] || []).push(fa); };
+    NATIONAL.forEach(function (h) { addFac({ id: h.id, name: h.name, reg: h.reg, prov: regProv[h.reg], national: true }); });
+    const KINDS = ['RSUD', 'RS Medika', 'RS Harapan', 'Klinik Utama Onkologi'];
+    const capOf = {};
+    PROVINCES.forEach(function (p) {
+      capOf[p] = CAP[p] || REGS[p].filter(function (r) { return /^Kota_/.test(r); })[0] || REGS[p][0];
+      REGS[p].forEach(function (r) {
+        const must = natReg[r] || r === capOf[p];
+        if (!must && hr(r, 12.9898) < 0.05) return;
+        const k = 1 + Math.floor(hr(r, 78.233) * (/^Kota_/.test(r) ? 4 : 3));
+        for (let j = 0; j < k; j++) addFac({ id: r + '~' + j, name: KINDS[j] + ' ' + regName(r), reg: r, prov: p, national: false });
+      });
+    });
+    const provRef = {};
+    PROVINCES.forEach(function (p) { provRef[p] = (regFac[capOf[p]] || [])[0] || facilities[0]; });
+    const HUB = { 'Aceh': 'n7', 'Sumatera Utara': 'n7', 'Riau': 'n7', 'Kepulauan Riau': 'n7', 'Sumatera Barat': 'n10', 'Jambi': 'n10', 'Bengkulu': 'n10', 'Sumatera Selatan': 'n10', 'Kepulauan Bangka Belitung': 'n1', 'Lampung': 'n1', 'Banten': 'n1', 'DKI Jakarta': 'n2', 'Jawa Barat': 'n3', 'Jawa Tengah': 'n6', 'DI Yogyakarta': 'n5', 'Jawa Timur': 'n4', 'Bali': 'n9', 'Nusa Tenggara Barat': 'n9', 'Nusa Tenggara Timur': 'n9' };
+    const hubOf = function (p) { return HUB[p] || (/^Kalimantan/.test(p) ? 'n4' : 'n8'); };
+    const facSorted = facilities.slice().sort(function (a, b) { return (a.national === b.national ? 0 : a.national ? -1 : 1) || a.name.localeCompare(b.name, 'id'); });
+
+    const cumulative = function (ws) { let acc = 0; const c = ws.map(function (w) { acc += w; return acc; }); return c.map(function (v) { return v / acc; }); };
+    const pickIdx = function (cum, u) { for (let k = 0; k < cum.length; k++) if (u <= cum[k]) return k; return cum.length - 1; };
+    const provCum = cumulative(PROVINCES.map(function (p) { return PROV_W[p] || 1; }));
+    const regCum = {};
+    PROVINCES.forEach(function (p) { regCum[p] = cumulative(REGS[p].map(function (r) { return (0.5 + hr(r, 78.233) * 1.5) * (/^Kota_/.test(r) ? 1.4 : 1); })); });
+
+    const TYPES = [
+      { k: 'Payudara', icd: 'C50', w: 21, f: 0.985, age: [50, 11], mik: 0.9, late: 0, rt: 0.45, mort: 0.8 },
+      { k: 'Serviks', icd: 'C53', w: 11, f: 1, age: [48, 10], mik: 0.88, late: 0, rt: 0.72, mort: 1 },
+      { k: 'Paru', icd: 'C33–C34', w: 10, f: 0.3, age: [60, 10], mik: 0.62, late: 1, rt: 0.35, mort: 1.7 },
+      { k: 'Kolorektal', icd: 'C18–C20', w: 9, f: 0.45, age: [56, 12], mik: 0.82, late: 0, rt: 0.3, mort: 1.1 },
+      { k: 'Hati', icd: 'C22', w: 6, f: 0.3, age: [55, 12], mik: 0.45, late: 1, rt: 0.12, mort: 1.8 },
+      { k: 'Nasofaring', icd: 'C11', w: 5, f: 0.3, age: [47, 12], mik: 0.86, late: 1, rt: 0.85, mort: 1 },
+      { k: 'Leukemia', icd: 'C91–C95', w: 5, f: 0.45, age: [24, 18], mik: 0.92, late: 0, heme: true, rt: 0.08, mort: 1.4 },
+      { k: 'Limfoma', icd: 'C81–C85', w: 4.5, f: 0.42, age: [45, 16], mik: 0.88, late: 0, heme: true, rt: 0.3, mort: 1 },
+      { k: 'Ovarium', icd: 'C56', w: 4, f: 1, age: [52, 11], mik: 0.84, late: 1, rt: 0.1, mort: 1.3 },
+      { k: 'Prostat', icd: 'C61', w: 3.5, f: 0, age: [67, 7], mik: 0.78, late: 0, rt: 0.4, mort: 0.8 },
+      { k: 'Tiroid', icd: 'C73', w: 3.5, f: 0.75, age: [44, 13], mik: 0.9, late: -1, rt: 0.2, mort: 0.3 },
+      { k: 'Lainnya', icd: 'C00–C97 lainnya', w: 17.5, f: 0.5, age: [52, 16], mik: 0.74, late: 0, rt: 0.3, mort: 1 }
+    ];
+    const typeCum = cumulative(TYPES.map(function (t) { return t.w; }));
+    const stageCum = TYPES.map(function (t) {
+      let sp = [0.07, 0.04, 0.15, 0.27, 0.27, 0.20];
+      if (t.heme) sp = [0.55, 0, 0.1, 0.12, 0.1, 0.13];
+      else if (t.late > 0) sp = [0.07, 0.02, 0.08, 0.2, 0.3, 0.33];
+      else if (t.late < 0) sp = [0.07, 0.06, 0.3, 0.3, 0.17, 0.1];
+      return cumulative(sp);
+    });
+    const AGE_BINS = [[14, '≤14'], [19, '15–19'], [24, '20–24'], [29, '25–29'], [34, '30–34'], [39, '35–39'], [44, '40–44'], [49, '45–49'], [54, '50–54'], [59, '55–59'], [64, '60–64'], [200, '≥65']];
+    const AGE_CATS = [{ k: 'anak', label: 'Anak & remaja', sub: '<19 tahun' }, { k: 'muda', label: 'Dewasa muda', sub: '19–44 tahun' }, { k: 'dewasa', label: 'Dewasa', sub: '45–59 tahun' }, { k: 'lansia', label: 'Lansia', sub: '≥60 tahun' }];
+    const ageBin = function (a) { for (let k = 0; k < AGE_BINS.length; k++) if (a <= AGE_BINS[k][0]) return k; return AGE_BINS.length - 1; };
+    const ageCat = function (a) { return a < 19 ? 'anak' : a < 45 ? 'muda' : a < 60 ? 'dewasa' : 'lansia'; };
+    const DATA_END = 33; // Okt 2026 (bulan ke-0 = Jan 2024)
+    const DUR_CUM = cumulative([0.2, 0.36, 0.24, 0.2]);
+    const CAUSE_CUM = cumulative([0.12, 0.21, 0.47, 0.2]);
+    const SMORT = [0.05, 0.006, 0.008, 0.02, 0.05, 0.13];
+
+    const recs = [];
+    let i = 0;
+    for (let m = 0; m <= DATA_END; m++) {
+      const nM = Math.round(1000 * (1 + 0.011 * m) * (1 + 0.05 * Math.sin(m * 0.9)));
+      for (let j = 0; j < nM; j++, i++) {
+        const dp = PROVINCES[pickIdx(provCum, rnd(i, 1))];
+        const dr = REGS[dp][pickIdx(regCum[dp], rnd(i, 2))];
+        const u = rnd(i, 3);
+        let fac;
+        if (u < 0.6 && regFac[dr]) fac = regFac[dr][Math.floor(rnd(i, 4) * regFac[dr].length)];
+        else if (u < 0.85) fac = provRef[dp];
+        else fac = rnd(i, 4) < 0.3 ? facById.n1 : facById[hubOf(dp)];
+        const ti = pickIdx(typeCum, rnd(i, 5));
+        const t = TYPES[ti];
+        const female = rnd(i, 6) < t.f;
+        const z = Math.sqrt(-2 * Math.log(Math.max(1e-9, rnd(i, 7)))) * Math.cos(2 * Math.PI * rnd(i, 8));
+        const age = Math.max(1, Math.min(94, Math.round(t.age[0] + z * t.age[1])));
+        const baru = rnd(i, 9) < 0.27;
+        const mikro = rnd(i, 10) < (baru ? t.mik : t.mik - 0.2);
+        const s = pickIdx(stageCum[ti], rnd(i, 11));
+        const um = rnd(i, 12);
+        const meta = s === 5 ? (um < 0.9 ? 2 : 0) : s === 0 ? (um < 0.7 ? 0 : um < 0.85 ? 2 : 1) : 1;
+        const treated = rnd(i, 13) < (s === 0 ? 0.45 : baru ? 0.55 : 0.7);
+        const tx = [false, false, false, false];
+        if (treated) {
+          tx[0] = rnd(i, 14) < (t.heme ? 0.05 : s === 0 ? 0.4 : s <= 3 ? 0.72 : s === 4 ? 0.5 : 0.18);
+          tx[1] = rnd(i, 15) < (t.heme ? 0.95 : s >= 4 ? 0.8 : s === 0 ? 0.5 : 0.45);
+          tx[2] = rnd(i, 16) < t.rt;
+          tx[3] = rnd(i, 17) < (s === 5 ? 0.6 : s === 4 ? 0.15 : 0.04);
+          if (!tx[0] && !tx[1] && !tx[2] && !tx[3]) tx[1] = true;
+        }
+        const dur = baru ? 0 : pickIdx(DUR_CUM, rnd(i, 18));
+        const died = rnd(i, 19) < SMORT[s] * t.mort;
+        const inap = died ? rnd(i, 20) < 0.78 : rnd(i, 20) < (s === 5 ? 0.6 : 0.38);
+        const cause = died ? pickIdx(CAUSE_CUM, rnd(i, 21)) : -1;
+        const out = died ? 2 : (rnd(i, 22) < 0.14 + 0.05 * dur ? 0 : 1);
+        recs.push({ m: m, dp: dp, dr: dr, fid: fac.id, fp: fac.prov, fr: fac.reg, t: ti, sex: female ? 'P' : 'L', ab: ageBin(age), ac: ageCat(age), baru: baru, mikro: mikro, s: s, meta: meta, tx: tx, treated: treated, dur: dur, died: died, inap: inap, cause: cause, out: out });
+      }
+    }
+
+    // Periode seperti dashboard stroke: lama 1/3/6/12 bulan, tahun, dan urutan slot (bulan/triwulan/semester).
+    const MN = ['Jan', 'Feb', 'Mar', 'Apr', 'Mei', 'Jun', 'Jul', 'Agt', 'Sep', 'Okt', 'Nov', 'Des'];
+    const slotLabels = function (mode) { return mode === '1' ? MN : mode === '3' ? ['Triwulan 1', 'Triwulan 2', 'Triwulan 3', 'Triwulan 4'] : mode === '6' ? ['Semester 1', 'Semester 2'] : ['1 Tahun']; };
+    const periodOf = function (sel) {
+      const len = Number(sel.mode), m0 = sel.index * len, m1 = m0 + len - 1;
+      const last = new Date(sel.year, m1 + 1, 0).getDate();
+      return { s: (sel.year - 2024) * 12 + m0, e: (sel.year - 2024) * 12 + m1, start: '1 ' + MN[m0] + ' ' + sel.year, end: last + ' ' + MN[m1] + ' ' + sel.year, label: '1 ' + MN[m0] + ' ' + sel.year + ' - ' + last + ' ' + MN[m1] + ' ' + sel.year };
+    };
+    const switchMode = function (sel, mode) { return { mode: mode, year: sel.year, index: Math.floor(sel.index * Number(sel.mode) / Number(mode)) }; };
+    this._lib = {
+      recs: recs, PROVINCES: PROVINCES, REGS: REGS, REGS_SORTED: REGS_SORTED, ALL_REGS: ALL_REGS, regProv: regProv, regName: regName,
+      facilities: facilities, facSorted: facSorted, facById: facById, nRegs: ALL_REGS.length, nRegFac: Object.keys(regFac).length,
+      TYPES: TYPES, AGE_BINS: AGE_BINS, AGE_CATS: AGE_CATS, slotLabels: slotLabels, periodOf: periodOf, switchMode: switchMode, DATA_END: DATA_END,
+      F0: { sel: { mode: '12', year: 2026, index: 0 }, province: 'all', city: 'all', facility: 'all', types: [], gender: 'all', ages: [] },
+      DUR: ['0–1 tahun', '1–3 tahun', '3–5 tahun', '>5 tahun'],
+      STAGES: ['Unknown', 'Stadium 0', 'Stadium 1', 'Stadium 2', 'Stadium 3', 'Stadium 4'],
+      META: ['Unknown', 'Non-metastasis', 'Metastasis'],
+      TX: ['Operasi Angkat Tumor', 'Terapi Sistemik', 'Radioterapi', 'Paliatif'],
+      OUT: ['Lost to follow up', 'Survive', 'Dead'],
+      CAUSE: ['Penyebab Langsung', 'Penyebab Antara', 'Penyebab Dasar', 'Bukan karena Kanker']
+    };
+    return this._lib;
+  }
+
+  filterRows(L, f, persp, s, e) {
+    const pk = persp === 'domisili' ? 'dp' : 'fp', rk = persp === 'domisili' ? 'dr' : 'fr';
+    let tset = null, aset = null;
+    if (f.types.length) { tset = {}; f.types.forEach(function (k) { tset[k] = true; }); }
+    if (f.ages.length) { aset = {}; f.ages.forEach(function (k) { aset[k] = true; }); }
+    const out = [], R = L.recs;
+    for (let k = 0; k < R.length; k++) {
+      const r = R[k];
+      if (r.m < s || r.m > e) continue;
+      if (f.province !== 'all' && r[pk] !== f.province) continue;
+      if (f.city !== 'all' && r[rk] !== f.city) continue;
+      if (f.facility !== 'all' && r.fid !== f.facility) continue;
+      if (tset && !tset[r.t]) continue;
+      if (f.gender !== 'all' && r.sex !== f.gender) continue;
+      if (aset && !aset[r.ac]) continue;
+      out.push(r);
+    }
+    return out;
+  }
+
+  agg(L, rows, persp) {
+    const pk = persp === 'domisili' ? 'dp' : 'fp', rk = persp === 'domisili' ? 'dr' : 'fr';
+    const z = function (n) { const a = []; for (let k = 0; k < n; k++) a.push(0); return a; };
+    const A = { n: rows.length, baru: 0, mikro: 0, baruMikro: 0, died: 0, diedCa: 0, sex: { P: 0, L: 0 }, age: z(L.AGE_BINS.length), type: z(L.TYPES.length), typeDiedCa: z(L.TYPES.length), stage: z(6), meta: z(3), treated: 0, tx: z(4), txT: 0, dur: z(4), durOut: [z(3), z(3), z(3), z(3)], out: z(3), cause: z(4), inap: 0, inapCa: 0, month: {}, prov: {}, reg: {}, fac: {}, facN: 0 };
+    for (let k = 0; k < rows.length; k++) {
+      const r = rows[k];
+      if (r.baru) { A.baru++; if (r.mikro) A.baruMikro++; }
+      if (r.mikro) A.mikro++;
+      A.sex[r.sex]++; A.age[r.ab]++; A.type[r.t]++; A.stage[r.s]++; A.meta[r.meta]++;
+      let nt = 0;
+      for (let q = 0; q < 4; q++) if (r.tx[q]) { A.tx[q]++; nt++; }
+      if (r.treated) A.treated++;
+      A.txT += nt;
+      A.dur[r.dur]++; A.durOut[r.dur][r.out]++; A.out[r.out]++;
+      const ca = r.died && r.cause !== 3;
+      if (r.died) { A.died++; A.cause[r.cause]++; if (ca) { A.diedCa++; A.typeDiedCa[r.t]++; } }
+      const ica = r.inap && ca;
+      if (r.inap) A.inap++;
+      if (ica) A.inapCa++;
+      const mo = A.month[r.m] || (A.month[r.m] = { n: 0, baru: 0, inap: 0, inapCa: 0 });
+      mo.n++; if (r.baru) mo.baru++; if (r.inap) mo.inap++; if (ica) mo.inapCa++;
+      const a = A.prov[r[pk]] || (A.prov[r[pk]] = { n: 0, baru: 0, mati: 0, tx: z(4), txT: 0 });
+      const b = A.reg[r[rk]] || (A.reg[r[rk]] = { n: 0, baru: 0, mati: 0, tx: z(4), txT: 0 });
+      a.n++; b.n++;
+      if (r.baru) { a.baru++; b.baru++; }
+      if (r.died) { a.mati++; b.mati++; }
+      if (nt) { for (let q = 0; q < 4; q++) if (r.tx[q]) { a.tx[q]++; b.tx[q]++; } a.txT += nt; b.txT += nt; }
+      A.fac[r.fid] = 1;
+    }
+    A.facN = Object.keys(A.fac).length;
+    return A;
+  }
+
+  cur() {
+    const L = this.L();
+    if (!L) return null;
+    const U = this.U();
+    const st = this.state;
+    const f = st.f || L.F0;
+    const persp = st.persp || 'fasyankes';
+    const key = persp + '|' + JSON.stringify(f);
+    if (this._memo && this._memo.key === key) return this._memo.val;
+    const P = L.periodOf(f.sel);
+    const s = P.s, e = Math.min(P.e, L.DATA_END);
+    const len = e - s + 1;
+    const prev = [s - len, s - 1];
+    const rows = this.filterRows(L, f, persp, s, e);
+    const A = this.agg(L, rows, persp);
+    const PA = prev[0] >= 0 ? this.agg(L, this.filterRows(L, f, persp, prev[0], prev[1]), persp) : null;
+    const geoF = f.province !== 'all' || f.city !== 'all';
+    const MA = geoF ? this.agg(L, this.filterRows(L, Object.assign({}, f, { province: 'all', city: 'all' }), persp, s, e), persp) : A;
+    const val = { f: f, persp: persp, P: P, s: s, e: e, prev: prev, A: A, PA: PA, MA: MA, periodShort: U.range(s, e), prevLabel: prev[0] >= 0 ? U.range(prev[0], prev[1]) : 'tidak tersedia' };
+    this._memo = { key: key, val: val };
+    return val;
+  }
+
+  setF(patch, keepOpen) {
+    const L = this.L();
+    const st = this.state;
+    const f = Object.assign({}, st.f || L.F0, patch);
+    const geoChange = ('province' in patch) || ('city' in patch) || ('facility' in patch);
+    this.setState({ f: f, dd: keepOpen ? st.dd : null, q: keepOpen ? st.q : '', geo: geoChange ? {} : st.geo, hov: {}, fFloat: keepOpen ? st.fFloat : false });
+  }
+
+  setGeo(id, patch) {
+    const g = Object.assign({}, this.state.geo || {});
+    g[id] = Object.assign({}, g[id] || {}, patch);
+    this.setState({ geo: g });
+  }
+
+  setHov(id, v) {
+    const h = Object.assign({}, this.state.hov || {});
+    if (h[id] === v) return;
+    h[id] = v;
+    this.setState({ hov: h });
+  }
+
+  nice(v) {
+    if (!(v > 0)) return 4;
+    const raw = v / 4;
+    const p = Math.pow(10, Math.floor(Math.log10(raw)));
+    const m = raw / p;
+    let step = (m <= 1 ? 1 : m <= 2 ? 2 : m <= 2.5 ? 2.5 : m <= 5 ? 5 : 10) * p;
+    if (step < 1) step = 1;
+    return step * 4;
+  }
+
+  lineModel(id, months, series, o) {
+    const self = this, U = this.U(), num = U.num;
+    const n = months.length;
+    let max = 0;
+    series.forEach(function (s) { s.values.forEach(function (v) { if (v !== null && v > max) max = v; }); });
+    const top = this.nice(max * 1.08);
+    const ticks = [0, 1, 2, 3, 4].map(function (k) { const v = top * (4 - k) / 4; return { top: (k * 25) + '%', label: num(v, v % 1 ? 1 : 0) }; });
+    const xp = function (i) { return (i + 0.5) / n * 100; };
+    const yp = function (v) { return (1 - v / top) * 100; };
+    const paths = series.map(function (s) {
+      let d = '', pen = false;
+      s.values.forEach(function (v, i) {
+        if (v === null) { pen = false; return; }
+        d += (pen ? 'L' : 'M') + (xp(i) * 10).toFixed(1) + ' ' + (yp(v) * 2.6).toFixed(1) + ' ';
+        pen = true;
+      });
+      return { d: d || 'M0 0', color: s.color };
+    });
+    const areas = series.filter(function (s) { return s.area; }).map(function (s) {
+      const pts = [];
+      s.values.forEach(function (v, i) { if (v !== null) pts.push([xp(i) * 10, yp(v) * 2.6]); });
+      if (pts.length < 2) return { d: 'M0 0', fill: 'none' };
+      let d = 'M' + pts[0][0].toFixed(1) + ' 260 ';
+      pts.forEach(function (pt) { d += 'L' + pt[0].toFixed(1) + ' ' + pt[1].toFixed(1) + ' '; });
+      d += 'L' + pts[pts.length - 1][0].toFixed(1) + ' 260 Z';
+      return { d: d, fill: s.area };
+    });
+    const dots = [];
+    series.forEach(function (s) { s.values.forEach(function (v, i) { if (v !== null) dots.push({ left: xp(i).toFixed(3) + '%', top: yp(v).toFixed(3) + '%', color: s.color }); }); });
+    const hv = (this.state.hov || {})[id];
+    const cols = months.map(function (m, i) {
+      const t = o.tip(i);
+      return {
+        left: (i / n * 100).toFixed(4) + '%', width: (100 / n).toFixed(4) + '%', label: o.labels[i],
+        bg: hv === i ? 'rgba(49, 51, 54, 0.06)' : 'transparent',
+        aria: t.title + ': ' + t.rows.map(function (r) { return r.label + ' ' + r.value; }).join(', '),
+        enter: function () { self.setHov(id, i); },
+        leave: function () { if ((self.state.hov || {})[id] === i) self.setHov(id, null); }
+      };
+    });
+    let tip = { rows: [] }, hasTip = false;
+    if (hv !== null && hv !== undefined && hv < n) {
+      const t = o.tip(hv);
+      tip = { left: xp(hv) + '%', tx: n > 4 && hv < 2 ? '-12%' : n > 4 && hv > n - 3 ? '-88%' : '-50%', title: t.title, rows: t.rows };
+      hasTip = true;
+    }
+    return { title: o.title, calc: function () { self.setState({ calc: o.calc, dd: null }); }, hasSub: !!o.sub, sub: o.sub || '', legend: series.map(function (s) { return { label: s.name, color: s.color }; }), ticks: ticks, paths: paths, areas: areas, dots: dots, cols: cols, hasTip: hasTip, tip: tip };
+  }
+
+  donut(items, total, centerLabel) {
+    const U = this.U();
+    const C = 263.894;
+    let acc = 0;
+    const nz = items.filter(function (it) { return it.value > 0; }).length;
+    const gap = nz > 1 ? 1.4 : 0;
+    const segs = items.filter(function (it) { return it.value > 0; }).map(function (it) {
+      const len = total ? it.value / total * C : 0;
+      const sg = { color: it.color, dash: Math.max(0.01, len - gap).toFixed(2) + ' ' + C, off: (-acc).toFixed(2) };
+      acc += len;
+      return sg;
+    });
+    const legend = items.map(function (it) { return { label: it.label, color: it.color, value: U.num(it.value), pct: '(' + U.pct(it.value, total) + ')', selectable: !!it.pick, plain: !it.pick, pick: it.pick || function () {}, active: !!it.active, fw: it.active ? '700' : '400' }; });
+    return { segs: segs, legend: legend, centerLabel: centerLabel, centerValue: U.num(total) };
+  }
+
+  pieModel(items, total, totalLabel) {
+    const U = this.U();
+    let a0 = -Math.PI / 2;
+    const pt = function (a) { return (50 + 48 * Math.cos(a)).toFixed(2) + ' ' + (50 + 48 * Math.sin(a)).toFixed(2); };
+    const slices = items.filter(function (it) { return it.value > 0 && total > 0; }).map(function (it) {
+      const a = it.value / total * Math.PI * 2;
+      const d = a >= Math.PI * 2 - 1e-6 ? 'M50 2 A48 48 0 1 1 49.99 2 Z' : 'M50 50 L' + pt(a0) + ' A48 48 0 ' + (a > Math.PI ? 1 : 0) + ' 1 ' + pt(a0 + a) + ' Z';
+      a0 += a;
+      return { d: d, color: it.color };
+    });
+    return { slices: slices, empty: slices.length === 0, legend: items.map(function (it) { return { label: it.label, color: it.color, value: U.num(it.value), pct: '(' + U.pct(it.value, total) + ')' }; }), totalLabel: totalLabel, total: U.num(total) };
+  }
+
+  barsModel(list, fmt, onPick, titleFn) {
+    const max = Math.max.apply(null, [1].concat(list.map(function (r) { return r.value; })));
+    return list.map(function (r) {
+      return { label: r.label, value: fmt(r), width: (r.value / max * 100).toFixed(1) + '%', selectable: !!onPick, plain: !onPick, pick: onPick ? function () { onPick(r); } : function () {}, title: titleFn ? titleFn(r) : '' };
+    });
+  }
+
+  stackModel(C) {
+    const self = this, L = this.L(), U = this.U(), num = U.num, A = C.A;
+    const COLORS = ['#B8EDEA', '#16B3AC', '#094845'];
+    const hv = (this.state.hov || {}).hasil;
+    const cols = L.DUR.map(function (lab, d) {
+      const o = A.durOut[d], t = o[0] + o[1] + o[2];
+      return {
+        label: lab,
+        segs: o.map(function (v, k) { return { h: (t ? v / t * 100 : 0).toFixed(2) + '%', color: COLORS[k] }; }),
+        bg: hv === d ? 'rgba(49, 51, 54, 0.06)' : 'transparent',
+        aria: lab + ': ' + L.OUT.map(function (nm, k) { return nm + ' ' + num(o[k]); }).join(', '),
+        enter: function () { self.setHov('hasil', d); },
+        leave: function () { if ((self.state.hov || {}).hasil === d) self.setHov('hasil', null); }
+      };
+    });
+    const tot = A.out[0] + A.out[1] + A.out[2];
+    const stats = [{ label: 'Total Kasus Kanker', value: num(A.n), pct: '', hasDot: false, color: '' }].concat(L.OUT.map(function (nm, k) { return { label: nm, value: num(A.out[k]), pct: '(' + U.pct(A.out[k], tot) + ')', hasDot: true, color: COLORS[k] }; }));
+    let tip = { rows: [] }, hasTip = false;
+    if (hv !== null && hv !== undefined) {
+      const o = A.durOut[hv], t = o[0] + o[1] + o[2];
+      tip = { left: ((hv + 0.5) / 4 * 100) + '%', tx: hv === 0 ? '-20%' : hv === 3 ? '-80%' : '-50%', title: L.DUR[hv], period: C.periodShort, value: num(t) + ' kasus', rows: L.OUT.map(function (nm, k) { return { label: nm, value: num(o[k]) + ' (' + U.pct(o[k], t) + ')', color: COLORS[k] }; }) };
+      hasTip = true;
+    }
+    return { cols: cols, stats: stats, ticks: [100, 75, 50, 25, 0].map(function (v, k) { return { top: (k * 25) + '%', label: v + '%' }; }), hasTip: hasTip, tip: tip };
+  }
+
+  geoModel(C, id) {
+    const self = this, L = this.L(), U = this.U(), num = U.num, map = this._map;
+    const gs = (this.state.geo || {})[id] || {};
+    const f = C.f, isT = id === 'tind';
+    const metric = gs.metric || 'all';
+    const MET = isT
+      ? [{ k: 'all', label: 'Semua' }, { k: 't0', label: 'Operasi Angkat Tumor' }, { k: 't1', label: 'Terapi Sistemik' }, { k: 't2', label: 'Radioterapi' }, { k: 't3', label: 'Paliatif' }]
+      : [{ k: 'all', label: 'Semua' }, { k: 'baru', label: 'Kasus Baru' }, { k: 'mati', label: 'Kematian' }];
+    const unit = isT ? 'tindakan' : metric === 'baru' ? 'kasus baru' : metric === 'mati' ? 'kematian' : 'kasus';
+    const locked = f.province !== 'all';
+    const drill = locked ? f.province : (gs.drill || null);
+    const src = C.MA;
+    const per = drill ? src.reg : src.prov;
+    const vo = function (o, w) { if (!o) return 0; w = w || metric; return w === 'all' ? (isT ? o.txT : o.n) : w === 'baru' ? o.baru : w === 'mati' ? o.mati : o.tx[+w.charAt(1)]; };
+    let natTotal = 0;
+    Object.keys(src.prov).forEach(function (p) { natTotal += vo(src.prov[p]); });
+    const AR = 792.546 / 316.664;
+    let items = [], vb = '0 0 792.546 316.664', ctx = '', provTotal = 0, bx = 0, by = 0, bw = 1, bh = 1;
+    if (!drill) {
+      if (map) { vb = '0 0 ' + map.pw + ' ' + map.ph; ctx = map.nb; }
+      items = L.PROVINCES.map(function (p) { const shp = map && map.prov[p]; return { key: p, label: p, inF: true, d: shp ? shp.d : '', cx: shp ? +shp.x : 50, cy: shp ? +shp.y : 50 }; });
+    } else {
+      provTotal = vo(src.prov[drill]);
+      const regs = L.REGS[drill] || [];
+      let box = null;
+      if (map) regs.forEach(function (rid) {
+        const r = map.reg[rid];
+        if (!r || rid === 'Kepulauan_Seribu') return;
+        const b = r.c || r.b;
+        box = box ? [Math.min(box[0], b[0]), Math.min(box[1], b[1]), Math.max(box[2], b[0] + b[2]), Math.max(box[3], b[1] + b[3])] : [b[0], b[1], b[0] + b[2], b[1] + b[3]];
+      });
+      if (box) {
+        const pad = drill === 'DKI Jakarta' ? 0.32 : 0.1;
+        bw = box[2] - box[0]; bh = box[3] - box[1]; bx = box[0] - bw * pad; by = box[1] - bh * pad; bw *= 1 + 2 * pad; bh *= 1 + 2 * pad;
+        if (bw / bh < AR) { const nw = bh * AR; bx -= (nw - bw) / 2; bw = nw; } else { const nh = bw / AR; by -= (nh - bh) / 2; bh = nh; }
+        vb = [bx, by, bw, bh].map(function (v) { return v.toFixed(2); }).join(' ');
+        const inRegs = {};
+        regs.forEach(function (rid) { inRegs[rid] = true; });
+        ctx = Object.keys(map.reg).filter(function (rid) { if (inRegs[rid]) return false; const b = map.reg[rid].b; return b[0] < bx + bw && b[0] + b[2] > bx && b[1] < by + bh && b[1] + b[3] > by; }).map(function (rid) { return map.reg[rid].d; }).join('');
+      }
+      items = L.REGS_SORTED[drill].map(function (rid) {
+        const r = map && map.reg[rid];
+        const b = r ? r.b : [bx, by, 0, 0];
+        const ax = r && r.a ? r.a[0] : b[0] + b[2] / 2, ay = r && r.a ? r.a[1] : b[1] + b[3] / 2;
+        return { key: rid, label: L.regName(rid), inF: f.city === 'all' || f.city === rid, d: r ? r.d : '', cx: (ax - bx) / bw * 100, cy: (ay - by) / bh * 100 };
+      });
+    }
+    const has = function (it) { return it.inF && vo(per[it.key]) > 0; };
+    const valued = items.filter(has);
+    const list = valued.map(function (it) { return { key: it.key, label: it.label, value: vo(per[it.key]) }; }).sort(function (a, b) { return b.value - a.value || a.label.localeCompare(b.label); });
+    const total = list.reduce(function (s2, r) { return s2 + r.value; }, 0);
+    const sorted = list.map(function (r) { return r.value; }).sort(function (a, b) { return a - b; });
+    const quant = function (p) { return sorted.length ? sorted[Math.min(sorted.length - 1, Math.floor(p * (sorted.length - 1)))] : 0; };
+    const roundNice = function (v) {
+      if (v <= 10) return Math.max(1, Math.round(v));
+      const p10 = Math.pow(10, Math.floor(Math.log10(v)));
+      return [1, 1.5, 2, 2.5, 3, 4, 5, 6, 7.5, 10].map(function (k) { return k * p10; }).reduce(function (bst, c) { return Math.abs(c - v) < Math.abs(bst - v) ? c : bst; });
+    };
+    const br = [roundNice(quant(0.25)), roundNice(quant(0.5)), roundNice(quant(0.75))];
+    if (br[1] <= br[0]) br[1] = br[0] + 1;
+    if (br[2] <= br[1]) br[2] = br[1] + 1;
+    const BINS = ['#B8EDEA', '#80DCD8', '#128F8A', '#094845'];
+    const NEUTRAL = '#CACCCF';
+    const binOf = function (v) { return v <= br[0] ? 0 : v <= br[1] ? 1 : v <= br[2] ? 2 : 3; };
+    const v0 = gs.view || { z: 1, px: 0, py: 0 };
+    const hoverOn = function (key) { return function () { if (!self._drag) self.setGeo(id, { hover: key }); }; };
+    const hoverOff = function (key) { return function () { const g = (self.state.geo || {})[id] || {}; if (g.hover === key) self.setGeo(id, { hover: null }); }; };
+    const pickArea = function (key) {
+      return drill
+        ? function () { self.setF({ province: drill, city: key, facility: 'all' }); }
+        : function () { self.setF({ province: key, city: 'all', facility: 'all' }); };
+    };
+    const rowsFor = function (o, v) {
+      const rows = [];
+      if (isT) {
+        if (metric === 'all') L.TX.forEach(function (lab, q) { rows.push({ label: lab, value: num(o.tx[q]) + ' (' + U.pct(o.tx[q], o.txT) + ')' }); });
+        else { rows.push({ label: 'Total tindakan', value: num(o.txT) }); rows.push({ label: 'Proporsi dari total tindakan', value: U.pct(v, o.txT) }); }
+      } else if (metric === 'all') {
+        rows.push({ label: 'Kasus baru', value: num(o.baru) + ' (' + U.pct(o.baru, o.n) + ')' });
+        rows.push({ label: 'Kematian', value: num(o.mati) + ' (' + U.pct(o.mati, o.n) + ')' });
+      } else {
+        rows.push({ label: 'Total kasus', value: num(o.n) });
+        rows.push({ label: metric === 'baru' ? 'Proporsi kasus baru' : 'Proporsi kematian', value: U.pct(v, o.n) });
+      }
+      rows.push({ label: drill ? 'Kontribusi terhadap ' + drill : 'Kontribusi nasional', value: U.pct(v, drill ? provTotal : natTotal) });
+      return rows;
+    };
+    const byKey = {};
+    const shapes = (map ? items : []).filter(function (it) { return it.d; }).map(function (it) {
+      const ok = has(it);
+      const v = ok ? vo(per[it.key]) : 0;
+      const fill = ok ? BINS[binOf(v)] : NEUTRAL;
+      byKey[it.key] = { it: it, ok: ok, v: v, fill: fill };
+      const click = drill ? (ok ? pickArea(it.key) : function () {}) : function () { self.setGeo(id, { drill: it.key, hover: null, view: null }); };
+      return { d: it.d, fill: fill, aria: it.label + ': ' + (ok ? num(v) + ' ' + unit : 'data tidak tersedia'), enter: hoverOn(it.key), leave: hoverOff(it.key), click: click };
+    });
+    let tip = { rows: [] }, hasTip = false, hl = null;
+    const hk = gs.hover;
+    if (hk && byKey[hk]) {
+      const bk = byKey[hk], it = bk.it;
+      const px = 50 + (it.cx - 50) * v0.z + v0.px, py = 50 + (it.cy - 50) * v0.z + v0.py;
+      const above = py > 42;
+      const cl = Math.max(0, Math.min(100, px));
+      tip = {
+        name: it.label, period: C.periodShort, dot: bk.fill, hasData: bk.ok, noData: !bk.ok, value: bk.ok ? num(bk.v) : '', unit: unit,
+        rows: bk.ok ? rowsFor(per[it.key], bk.v) : [],
+        status: !it.inF ? 'Di luar filter aktif' : 'Data tidak tersedia',
+        reason: !it.inF ? 'Wilayah ini tidak termasuk filter wilayah yang dipilih.' : 'Belum ada ' + unit + ' pada periode dan filter terpilih.',
+        hasHint: !drill || bk.ok, hint: drill ? 'Klik untuk memfilter dashboard ke kab/kota ini' : 'Klik untuk melihat kabupaten/kota',
+        left: px.toFixed(2) + '%', top: py.toFixed(2) + '%', tx: cl < 22 ? '-12%' : cl > 78 ? '-88%' : '-50%', ty: above ? 'calc(-100% - 14px)' : '14px',
+        above: above, below: !above, arrowLeft: cl < 22 ? '12%' : cl > 78 ? '88%' : '50%'
+      };
+      hasTip = true;
+      hl = { d: it.d, fill: bk.fill };
+    }
+    const maxBar = Math.max.apply(null, [1].concat(list.map(function (r) { return r.value; })));
+    const bars = list.map(function (r) { return { label: r.label, value: num(r.value), width: (r.value / maxBar * 100).toFixed(1) + '%', bg: hk === r.key ? '#F1F2F3' : 'transparent', enter: hoverOn(r.key), leave: hoverOff(r.key), pick: pickArea(r.key) }; });
+    const legend = [0, 1, 2, 3].map(function (k) {
+      const lo = k === 0 ? 1 : br[k - 1] + 1;
+      return { color: BINS[k], label: k === 3 ? '>' + num(br[2]) + ' ' + (isT ? 'tindakan' : 'kasus') : (lo >= br[k] ? num(br[k]) : num(lo) + '–' + num(br[k])) + ' ' + (isT ? 'tindakan' : 'kasus') };
+    }).concat([{ color: NEUTRAL, label: 'Data tidak tersedia / di luar filter' }]);
+    const clampV = function (z, px, py) { const lim = (z - 1) * 50; return { z: z, px: Math.max(-lim, Math.min(lim, px)), py: Math.max(-lim, Math.min(lim, py)) }; };
+    const seg = MET.map(function (m) {
+      const a = m.k === metric;
+      return { label: m.label, active: a, fg: a ? '#16B3AC' : '#62686F', fw: a ? '700' : '400', bg: a ? '#F1F2F3' : 'transparent', pick: function () { self.setGeo(id, { metric: m.k, hover: null }); } };
+    });
+    const hi = list[0], lo = list[list.length - 1];
+    const area = drill ? 'Kab/Kota' : 'Provinsi';
+    const word = isT ? 'Tindakan' : metric === 'mati' ? 'Kematian' : metric === 'baru' ? 'Kasus Baru' : 'Kasus';
+    const totalLabel = isT ? (metric === 'all' ? 'Total Tindakan Kasus Kanker' : 'Total ' + MET.filter(function (m) { return m.k === metric; })[0].label) : metric === 'baru' ? 'Total Kasus Kanker Baru' : metric === 'mati' ? 'Total Kematian' : 'Total Kasus Kanker';
+    const stats = [
+      { label: totalLabel + (drill ? ' · ' + drill : ''), value: num(total), sub: '', hasDot: false, dot: '' },
+      { label: 'Total ' + area + ' Terpantau', value: num(valued.length), sub: ' dari ' + items.length, hasDot: false, dot: '' },
+      { label: area + ' dengan ' + word + ' Tertinggi', value: hi ? hi.label : '—', sub: hi ? ' | ' + num(hi.value) + ' ' + unit : '', hasDot: true, dot: '#F02D2D' },
+      { label: area + ' dengan ' + word + ' Terendah', value: lo ? lo.label : '—', sub: lo ? ' | ' + num(lo.value) + ' ' + unit : '', hasDot: true, dot: '#3CC14E' }
+    ];
+    return {
+      title: isT ? 'Sebaran Tindakan Kanker' : 'Sebaran Kasus Kanker',
+      caption: C.persp === 'domisili' ? 'Berdasarkan domisili pasien' : 'Berdasarkan lokasi fasyankes',
+      calc: function () { self.setState({ calc: isT ? 'sebaranTind' : 'sebaran', dd: null }); },
+      seg: seg, stats: stats, bars: bars, noBars: bars.length === 0, shapes: shapes, legend: legend,
+      vb: vb, ctx: ctx || 'M0 0', hasCtx: !!ctx, isDrill: !!drill,
+      crumb: drill ? 'Indonesia  ›  ' + drill : 'Indonesia',
+      crumbSub: drill ? ' · ' + items.length + ' kabupaten/kota' : ' · klik provinsi untuk melihat kabupaten/kota',
+      back: function () { if (locked) self.setF({ province: 'all', city: 'all', facility: 'all' }); else self.setGeo(id, { drill: null, hover: null, view: null }); },
+      loading: !map, loadText: this._mapErr ? 'Peta tidak dapat dimuat.' : 'Memuat peta…',
+      transform: 'translate(' + v0.px.toFixed(2) + '%, ' + v0.py.toFixed(2) + '%) scale(' + v0.z + ')',
+      cursor: v0.z > 1 ? 'grab' : 'default',
+      hasHl: !!hl, hlD: hl ? hl.d : 'M0 0', hlFill: hl ? hl.fill : 'none', hasTip: hasTip, tip: tip,
+      zin: function () { self.setGeo(id, { view: clampV(Math.min(4, v0.z * 1.5), v0.px, v0.py) }); },
+      zout: function () { const zz = v0.z / 1.5; self.setGeo(id, { view: zz <= 1.01 ? { z: 1, px: 0, py: 0 } : clampV(zz, v0.px, v0.py) }); },
+      fit: function () { self.setGeo(id, { view: null }); },
+      down: function (ev) { if (v0.z <= 1) return; const r = ev.currentTarget.getBoundingClientRect(); self._drag = { id: id, x: ev.clientX, y: ev.clientY, px: v0.px, py: v0.py, w: r.width || 1, h: r.height || 1 }; },
+      move: function (ev) { const d = self._drag; if (!d || d.id !== id) return; self.setGeo(id, { view: clampV(v0.z, d.px + (ev.clientX - d.x) / d.w * 100, d.py + (ev.clientY - d.y) / d.h * 100), hover: null }); },
+      up: function () { if (self._drag) self._drag = null; }
+    };
+  }
+
+  defs(C) {
+    const L = this.L(), U = this.U(), num = U.num, A = C.A, PA = C.PA;
+    const geoWord = C.persp === 'domisili' ? 'domisili pasien' : 'lokasi fasyankes';
+    const chg = function (v, pv, isPct) {
+      if (pv === null || pv === undefined || v === null) return '—';
+      if (isPct) return (v - pv >= 0 ? '+' : '−') + num(Math.abs(v - pv), 1) + ' pp';
+      return pv ? (v - pv >= 0 ? '+' : '−') + num(Math.abs((v - pv) / pv * 100), 1) + '%' : '—';
+    };
+    const pc = function (a, b) { return num(a) + ' (' + U.pct(a, b) + ')'; };
+    const prevRow = function (pv, isPct) { return { label: 'Periode sebelumnya (' + C.prevLabel + ')', value: pv === null || pv === undefined ? '—' : isPct ? num(pv, 1) + '%' : num(pv) }; };
+    const sum = function (arr) { return arr.reduce(function (a, b) { return a + b; }, 0); };
+    const provList = Object.keys(A.prov).map(function (p) { return { p: p, n: A.prov[p].n, t: A.prov[p].txT }; });
+    const byN = provList.slice().sort(function (a, b) { return b.n - a.n; });
+    const byT = provList.filter(function (x) { return x.t > 0; }).sort(function (a, b) { return b.t - a.t; });
+    const monthsData = Object.keys(A.month).map(function (m) { return { m: +m, n: A.month[m].n }; }).sort(function (a, b) { return b.n - a.n; });
+    const ageTop = A.age.map(function (v, k) { return { v: v, k: k }; }).sort(function (a, b) { return b.v - a.v; })[0];
+    const typesRank = L.TYPES.map(function (t, k) { return { k: t.k, v: A.type[k] }; }).filter(function (x) { return x.k !== 'Lainnya'; }).sort(function (a, b) { return b.v - a.v; });
+    const top10Sum = sum(typesRank.slice(0, 10).map(function (x) { return x.v; }));
+    const deathRank = L.TYPES.map(function (t, k) { return { k: t.k, v: A.typeDiedCa[k] }; }).filter(function (x) { return x.k !== 'Lainnya'; }).sort(function (a, b) { return b.v - a.v; });
+    const bm = A.baru ? A.baruMikro / A.baru * 100 : null;
+    const pbm = PA && PA.baru ? PA.baruMikro / PA.baru * 100 : null;
+    const rk = 'Ringkasan Utama', ep = 'Epidemiologi', dx = 'Analisis Diagnosa Kanker', mp = 'Mutu Pelayanan', lk = 'Luaran Klinis';
+    const changeNote = 'Perubahan = (periode ini − periode sebelumnya) ÷ periode sebelumnya × 100%';
+    return [
+      { key: 'total', group: rk, title: 'Total Kasus Kanker', def: 'Jumlah kasus kanker yang dilaporkan fasyankes pada periode terpilih, setelah semua filter diterapkan. ' + changeNote + '.', formula: 'Σ kasus kanker pada periode', rows: [{ label: 'Periode', value: C.periodShort }, { label: 'Jumlah kasus', value: num(A.n) }, prevRow(PA && PA.n), { label: 'Perubahan', value: chg(A.n, PA && PA.n) }], result: num(A.n) },
+      { key: 'mikro', group: rk, title: 'Total Kasus Diperiksa Mikroskopis', def: 'Kasus dengan basis diagnosis mikroskopis, yaitu histopatologi atau sitologi.', formula: 'Σ kasus dengan basis diagnosis mikroskopis', rows: [{ label: 'Kasus mikroskopis', value: num(A.mikro) }, { label: 'Total kasus', value: num(A.n) }, { label: 'Proporsi terhadap total kasus', value: U.pct(A.mikro, A.n) }, prevRow(PA && PA.mikro), { label: 'Perubahan', value: chg(A.mikro, PA && PA.mikro) }], result: num(A.mikro) },
+      { key: 'baru', group: rk, title: 'Total Kasus Kanker Baru', def: 'Kasus yang didiagnosis pertama kali pada periode terpilih.', formula: 'Σ kasus dengan tanggal diagnosis pertama di dalam periode', rows: [{ label: 'Kasus baru', value: num(A.baru) }, { label: 'Total kasus', value: num(A.n) }, { label: 'Proporsi kasus baru', value: U.pct(A.baru, A.n) }, prevRow(PA && PA.baru), { label: 'Perubahan', value: chg(A.baru, PA && PA.baru) }], result: num(A.baru) },
+      { key: 'baruMikro', group: rk, title: 'Kasus Baru Diperiksa Mikroskopis', def: 'Kasus baru dengan basis diagnosis mikroskopis dibagi seluruh kasus baru. Perubahan ditulis dalam poin persentase (pp).', formula: 'Kasus baru mikroskopis ÷ kasus baru × 100%', rows: [{ label: 'Pembilang: kasus baru mikroskopis', value: num(A.baruMikro) }, { label: 'Penyebut: kasus baru', value: num(A.baru) }, prevRow(pbm, true), { label: 'Perubahan', value: chg(bm, pbm, true) }], result: bm === null ? '—' : num(bm, 1) + '%' },
+      { key: 'mati', group: rk, title: 'Total Kematian (Mortality)', def: 'Kasus dengan status meninggal pada periode terpilih, semua penyebab. Kenaikan ditandai merah.', formula: 'Σ kasus dengan status meninggal pada periode', rows: [{ label: 'Meninggal akibat kanker', value: pc(A.diedCa, A.died) }, { label: 'Meninggal bukan karena kanker', value: pc(A.died - A.diedCa, A.died) }, { label: 'Case fatality (meninggal ÷ total kasus)', value: U.pct(A.died, A.n) }, prevRow(PA && PA.died), { label: 'Perubahan', value: chg(A.died, PA && PA.died) }], result: num(A.died) },
+      { key: 'tren', group: ep, title: 'Tren Kasus Kanker', def: 'Jumlah kasus dan kasus baru per bulan laporan. Bulan setelah Oktober 2026 belum memiliki data.', formula: 'Kasus bulan m = Σ kasus dengan bulan laporan = m', rows: [{ label: 'Bulan berdata', value: num(Object.keys(A.month).length) + ' bulan' }, { label: 'Rata-rata kasus per bulan', value: num(Object.keys(A.month).length ? A.n / Object.keys(A.month).length : 0) }, { label: 'Bulan tertinggi', value: monthsData[0] ? U.ml(monthsData[0].m) + ' · ' + num(monthsData[0].n) : '—' }, { label: 'Σ semua bulan', value: num(sum(monthsData.map(function (x) { return x.n; }))) }], result: num(A.n) },
+      { key: 'sebaran', group: ep, title: 'Sebaran Kasus Kanker', def: 'Kasus dikelompokkan menurut provinsi ' + geoWord + '. Warna peta memakai empat kelas kuartil dari wilayah yang tampil; wilayah tanpa kasus berwarna abu-abu.', formula: 'Kasus provinsi p = Σ kasus dengan provinsi ' + geoWord + ' = p', rows: [{ label: 'Provinsi berdata', value: num(provList.length) + ' dari 38' }, { label: 'Tertinggi', value: byN[0] ? byN[0].p + ' · ' + num(byN[0].n) : '—' }, { label: 'Terendah', value: byN.length ? byN[byN.length - 1].p + ' · ' + num(byN[byN.length - 1].n) : '—' }, { label: 'Σ semua provinsi', value: num(sum(provList.map(function (x) { return x.n; }))) }], result: num(provList.length) + ' provinsi' },
+      { key: 'sex', group: ep, title: 'Distribusi Jenis Kelamin', def: 'Proporsi kasus menurut jenis kelamin pasien.', formula: 'Kasus per jenis kelamin ÷ total kasus × 100%', rows: [{ label: 'Perempuan', value: pc(A.sex.P, A.n) }, { label: 'Laki-laki', value: pc(A.sex.L, A.n) }, { label: 'Total', value: num(A.sex.P + A.sex.L) }], result: U.pct(A.sex.P, A.n) + ' perempuan' },
+      { key: 'age', group: ep, title: 'Distribusi Kelompok Umur', def: 'Umur pasien saat diagnosis, dikelompokkan per 5 tahun.', formula: 'Kasus per kelompok umur ÷ total kasus × 100%', rows: [{ label: 'Kelompok terbanyak', value: ageTop ? L.AGE_BINS[ageTop.k][1] + ' tahun · ' + pc(ageTop.v, A.n) : '—' }, { label: 'Σ semua kelompok', value: num(sum(A.age)) }], result: ageTop ? L.AGE_BINS[ageTop.k][1] + ' tahun' : '—' },
+      { key: 'top10', group: ep, title: '10 Kasus Kanker Tertinggi', def: 'Jenis kanker menurut topografi ICD-10, diurutkan berdasarkan jumlah kasus. Kategori Lainnya tidak ikut diperingkat.', formula: 'Peringkat Σ kasus per jenis kanker', rows: typesRank.slice(0, 3).map(function (x, k) { return { label: 'Peringkat ' + (k + 1) + ' · ' + x.k, value: pc(x.v, A.n) }; }).concat([{ label: 'Porsi 10 jenis teratas', value: U.pct(top10Sum, A.n) }]), result: typesRank[0] ? typesRank[0].k : '—' },
+      { key: 'stadium', group: dx, title: 'Distribusi Stadium', def: 'Stadium saat diagnosis. Unknown berarti stadium tidak tercatat atau tidak berlaku.', formula: 'Kasus per stadium ÷ total kasus × 100%', rows: [{ label: 'Stadium lanjut (3–4)', value: pc(A.stage[4] + A.stage[5], A.n) }, { label: 'Unknown', value: pc(A.stage[0], A.n) }, { label: 'Σ semua stadium', value: num(sum(A.stage)) }], result: U.pct(A.stage[4] + A.stage[5], A.n) + ' lanjut' },
+      { key: 'meta', group: dx, title: 'Distribusi Diagnosis Metastasis', def: 'Status penyebaran jauh saat diagnosis.', formula: 'Kasus per status metastasis ÷ total kasus × 100%', rows: L.META.map(function (nm, k) { return { label: nm, value: pc(A.meta[k], A.n) }; }), result: U.pct(A.meta[2], A.n) + ' metastasis' },
+      { key: 'tindakanProp', group: mp, title: 'Proporsi Kasus Berdasarkan Tindakan', def: 'Kasus yang sudah menerima minimal satu tindakan dibagi seluruh kasus.', formula: 'Kasus dengan ≥1 tindakan ÷ total kasus × 100%', rows: [{ label: 'Sudah ada tindakan', value: num(A.treated) }, { label: 'Belum ada tindakan', value: num(A.n - A.treated) }, { label: 'Total kasus', value: num(A.n) }], result: U.pct(A.treated, A.n) },
+      { key: 'tindakanJenis', group: mp, title: 'Jenis Tindakan pada Kasus yang Sudah Ada Tindakan', def: 'Satu kasus bisa menerima lebih dari satu jenis tindakan, sehingga jumlah persentasenya lebih dari 100%.', formula: 'Kasus dengan jenis tindakan t ÷ kasus yang sudah ada tindakan × 100%', rows: L.TX.map(function (nm, k) { return { label: nm, value: pc(A.tx[k], A.treated) }; }).concat([{ label: 'Rata-rata jenis tindakan per kasus ditindak', value: A.treated ? num(A.txT / A.treated, 2) : '—' }]), result: num(A.txT) + ' tindakan' },
+      { key: 'sebaranTind', group: mp, title: 'Sebaran Tindakan Kanker', def: 'Tindakan dikelompokkan menurut provinsi ' + geoWord + '.', formula: 'Tindakan provinsi p = Σ jenis tindakan pada kasus di provinsi p', rows: [{ label: 'Total tindakan', value: num(A.txT) }, { label: 'Provinsi dengan tindakan', value: num(byT.length) + ' dari 38' }, { label: 'Tertinggi', value: byT[0] ? byT[0].p + ' · ' + num(byT[0].t) : '—' }], result: num(A.txT) },
+      { key: 'lama', group: lk, title: 'Lama Berobat Pasien Kanker', def: 'Selisih tanggal diagnosis pertama dengan kunjungan terakhir pada periode. Kasus baru selalu masuk 0–1 tahun.', formula: 'Kasus per kelompok lama berobat ÷ total kasus × 100%', rows: L.DUR.map(function (nm, k) { return { label: nm, value: pc(A.dur[k], A.n) }; }), result: num(sum(A.dur)) },
+      { key: 'hasil', group: lk, title: 'Hasil Berobat Berdasarkan Lama Berobat', def: 'Status terakhir pasien: Lost to follow up (tidak kembali kontrol lebih dari 6 bulan), Survive, atau Dead. Setiap batang menjumlah 100%.', formula: 'Kasus per status ÷ kasus pada kelompok lama berobat × 100%', rows: L.OUT.map(function (nm, k) { return { label: nm, value: pc(A.out[k], A.n) }; }), result: U.pct(A.out[1], A.n) + ' survive' },
+      { key: 'penyebab', group: lk, title: 'Penyebab Kematian Pasien Kanker', def: 'Kategori kanker pada sertifikat kematian: penyebab langsung, antara, atau dasar. Bukan karena kanker = kanker tidak tercantum sebagai penyebab.', formula: 'Kematian per kategori ÷ total kematian × 100%', rows: L.CAUSE.map(function (nm, k) { return { label: nm, value: pc(A.cause[k], A.died) }; }), result: num(A.died) + ' kematian' },
+      { key: 'top10mati', group: lk, title: '10 Kasus Kanker Penyebab Kematian Tertinggi', def: 'Kematian akibat kanker (kategori langsung, antara, atau dasar) menurut jenis kanker.', formula: 'Peringkat Σ kematian akibat kanker per jenis kanker', rows: [{ label: 'Total kematian akibat kanker', value: num(A.diedCa) }, { label: 'Peringkat 1', value: deathRank[0] ? deathRank[0].k + ' · ' + num(deathRank[0].v) : '—' }], result: deathRank[0] ? deathRank[0].k : '—' },
+      { key: 'ihm', group: lk, title: 'In-Hospital Cancer Mortality', def: 'Pasien rawat inap yang meninggal akibat kanker dibagi seluruh pasien rawat inap pada periode.', formula: 'Kematian akibat kanker saat rawat inap ÷ pasien rawat inap × 100%', rows: [{ label: 'Pembilang: kematian akibat kanker saat dirawat', value: num(A.inapCa) }, { label: 'Penyebut: total pasien dirawat', value: num(A.inap) }], result: U.pct(A.inapCa, A.inap) }
+    ];
+  }
+
+  renderVals() {
+    const self = this, st = this.state, U = this.U(), num = U.num;
+    const tab = st.tab || (this.props.startTab === 'Perhitungan' ? 'calc' : 'dash');
+    const foot = tab === 'calc'
+      ? { label: 'Kembali ke Dashboard', pick: function () { self.setState({ tab: 'dash', dd: null, calc: null }); } }
+      : { label: 'Info Perhitungan Data Dummy', pick: function () { self.setState({ tab: 'calc', dd: null, calc: null }); } };
+    const noop = function () {};
+    const L = this.L();
+    if (!L) {
+      return { ready: false, notReady: true, loadText: this._regsErr ? 'Data wilayah tidak dapat dimuat. Muat ulang halaman.' : 'Menyiapkan data simulasi…', foot: foot, isDash: tab === 'dash', isCalc: tab === 'calc', persps: [], filters: [], ddOpen: false, closeDd: noop, q: '', onQ: noop, facInfo: '', reset: noop, blocks: [], gen: [], defs: [], checks: [], calcScope: '', hasCalc: false, cd: { rows: [] }, closeCalc: noop, goCalc: noop };
+    }
+    const C = this.cur(), A = C.A, PA = C.PA, f = C.f;
+
+    // Perspektif
+    const persps = [
+      { k: 'fasyankes', title: 'Sebaran Fasyankes', desc: 'Distribusi kasus kanker berdasarkan lokasi fasilitas pelayanan kesehatan.' },
+      { k: 'domisili', title: 'Sebaran Domisili Pasien', desc: 'Distribusi kasus kanker berdasarkan wilayah domisili pasien.' }
+    ].map(function (p) {
+      const a = C.persp === p.k;
+      return { title: p.title, desc: p.desc, isFas: p.k === 'fasyankes', isDom: p.k === 'domisili', active: a, bd: a ? '#16B3AC' : '#E4E5E7', bg: a ? '#EFFBFB' : '#FFFFFF', iconBg: a ? '#16B3AC' : '#E1FBFA', iconFg: a ? '#FFFFFF' : '#128F8A', ring: a ? '#16B3AC' : '#CACCCF', dot: a ? '#16B3AC' : 'transparent', pick: function () { self.setState({ persp: p.k, geo: {}, hov: {}, dd: null }); } };
+    });
+
+    // Filter
+    const q = (st.q || '').trim().toLowerCase();
+    const match = function (s) { return !q || s.toLowerCase().indexOf(q) >= 0; };
+    const dd = st.dd;
+    const onQ = function (ev) { self.setState({ q: ev && ev.target ? ev.target.value : '' }); };
+    const closeDd = function () { self.setState({ dd: null, q: '' }); };
+    const opt = function (label, sub, active, pick, multi) { return { label: label, sub: sub || '', hasSub: !!sub, active: active, pick: pick, multi: !!multi, check: !multi && active, bg: active ? '#E1FBFA' : 'transparent', fw: active ? '700' : '500', boxBg: active ? '#0D6B67' : '#FFFFFF', boxBd: active ? '#0D6B67' : '#CACCCF' }; };
+    const LIMIT = 60;
+    const moreText = function (n) { return n > LIMIT ? 'Menampilkan ' + LIMIT + ' dari ' + num(n) + '. Ketik untuk mempersempit pencarian.' : ''; };
+    const mk = function (key, label, display, options, o) {
+      o = o || {};
+      return { key: key, label: label, aria: label + ': ' + display, display: display, options: options, open: dd === key, toggle: function () { self.setState({ dd: dd === key ? null : key, q: '' }); }, searchable: !!o.searchable, multi: !!o.multi, isPeriod: key === 'period', border: dd === key ? '#16B3AC' : '#CACCCF', none: options.length === 0, noneText: 'Tidak ada pilihan yang cocok.', hasMore: !!o.more, more: o.more || '', clear: o.clear || noop, placeholder: 'Cari ' + label.toLowerCase() + '…', q: st.q || '', onQ: onQ, done: closeDd, isList: key !== 'period', pp: { modes: [], slots: [] } };
+    };
+    const short = function (arr) { return arr.slice(0, 2).join(', ') + (arr.length > 2 ? ' +' + (arr.length - 2) + ' lainnya' : ''); };
+    // Semua opsi dipilih tetap tercentang, tapi tampil seperti default (semua data).
+    const allT = f.types.length === 0 || f.types.length >= L.TYPES.length;
+    const allA = f.ages.length === 0 || f.ages.length >= L.AGE_CATS.length;
+    const toggleIn = function (arr, v) { return arr.indexOf(v) >= 0 ? arr.filter(function (x) { return x !== v; }) : arr.concat([v]); };
+    const fPeriod = mk('period', 'Periode', C.P.label, []);
+    const draft = st.draft || f.sel;
+    const dp = L.periodOf(draft);
+    const ypg = st.ypg || 2021 + Math.floor((draft.year - 2021) / 20) * 20;
+    fPeriod.none = false;
+    fPeriod.toggle = function () { self.setState({ dd: dd === 'period' ? null : 'period', draft: f.sel, q: '', ypg: null }); };
+    fPeriod.pp = {
+      start: dp.start, end: dp.end, year: String(draft.year),
+      slotCols: draft.mode === '1' ? 'repeat(4, minmax(0, 1fr))' : draft.mode === '3' ? 'repeat(2, minmax(0, 1fr))' : draft.mode === '6' ? 'repeat(2, minmax(0, 1fr))' : 'minmax(0, 1fr)',
+      modes: ['1', '3', '6', '12'].map(function (m) {
+        const a = draft.mode === m;
+        return { label: m === '12' ? '1 Tahun' : m + ' Bulan', active: a, fg: a ? '#16B3AC' : '#62686F', bg: 'transparent', fw: a ? '700' : '500', pick: function () { self.setState({ draft: L.switchMode(draft, m) }); } };
+      }),
+      slots: L.slotLabels(draft.mode).map(function (lab, k) {
+        const a = draft.index === k;
+        return { label: lab, active: a, fg: a ? '#FFFFFF' : '#313336', bg: a ? '#16B3AC' : 'transparent', fw: a ? '700' : '500', bd: a ? '#16B3AC' : 'transparent', pick: function () { self.setState({ draft: Object.assign({}, draft, { index: k }) }); } };
+      }),
+      isYears: draft.mode === '12', isSlots: draft.mode !== '12',
+      yrRange: ypg + ' - ' + (ypg + 19),
+      yrPrev: function () { self.setState({ ypg: ypg - 20 }); },
+      yrNext: function () { self.setState({ ypg: ypg + 20 }); },
+      years: Array.from({ length: 20 }, function (_, k) {
+        const y = ypg + k, a = draft.year === y, dis = y > 2026;
+        return { label: String(y), active: a, disabled: dis, bg: a ? '#16B3AC' : 'transparent', fg: a ? '#FFFFFF' : dis ? '#9DA2A8' : '#313336', fw: a || !dis ? '700' : '500', cursor: dis ? 'default' : 'pointer', pick: function () { if (!dis) self.setState({ draft: Object.assign({}, draft, { year: y, index: 0 }) }); } };
+      }),
+      yearPrev: function () { if (draft.year > 2024) self.setState({ draft: Object.assign({}, draft, { year: draft.year - 1 }) }); },
+      yearNext: function () { if (draft.year < 2026) self.setState({ draft: Object.assign({}, draft, { year: draft.year + 1 }) }); },
+      cancel: closeDd,
+      apply: function () { self.setF({ sel: draft }); }
+    };
+    const fProv = mk('province', 'Provinsi', f.province === 'all' ? 'Semua Provinsi' : f.province,
+      (q ? [] : [opt('Semua Provinsi', '', f.province === 'all', function () { self.setF({ province: 'all', city: 'all', facility: 'all' }); })]).concat(
+        L.PROVINCES.filter(match).map(function (p) { const o = C.MA.prov[p]; return opt(p, (o ? num(o.n) : '0') + ' kasus', f.province === p, function () { self.setF({ province: p, city: 'all', facility: 'all' }); }); })),
+      { searchable: true });
+    const regPool = (f.province !== 'all' ? L.REGS_SORTED[f.province] : L.ALL_REGS).filter(function (r) { return match(L.regName(r)); });
+    const fCity = mk('city', 'Kabupaten/Kota', f.city === 'all' ? 'Semua Kabupaten/Kota' : L.regName(f.city),
+      (q ? [] : [opt('Semua Kabupaten/Kota', '', f.city === 'all', function () { self.setF({ city: 'all', facility: 'all' }); })]).concat(
+        regPool.slice(0, LIMIT).map(function (r) { return opt(L.regName(r), f.province === 'all' ? L.regProv[r] : '', f.city === r, function () { self.setF({ province: L.regProv[r], city: r, facility: 'all' }); }); })),
+      { searchable: true, more: moreText(regPool.length) });
+    const facPool = L.facSorted.filter(function (x) { return (f.province === 'all' || x.prov === f.province) && (f.city === 'all' || x.reg === f.city) && match(x.name); });
+    const fFac = mk('facility', 'Fasyankes Pelapor', f.facility === 'all' ? 'Semua Fasyankes Pelapor' : (L.facById[f.facility] || {}).name || 'Fasyankes',
+      (q ? [] : [opt('Semua Fasyankes Pelapor', '', f.facility === 'all', function () { self.setF({ facility: 'all' }); })]).concat(
+        facPool.slice(0, LIMIT).map(function (x) { return opt(x.name, (x.national ? 'RS rujukan nasional · ' : '') + L.regName(x.reg) + ', ' + x.prov, f.facility === x.id, function () { if (C.persp === 'fasyankes') self.setF({ province: x.prov, city: x.reg, facility: x.id }); else self.setF({ facility: x.id }); }); })),
+      { searchable: true, more: moreText(facPool.length) });
+    const fType = mk('type', 'Jenis Kanker', allT ? 'Semua Jenis Kanker' : short(f.types.map(function (k) { return L.TYPES[k].k; })),
+      L.TYPES.map(function (t, ti) { return { t: t, ti: ti }; }).filter(function (o) { return match(o.t.k); }).map(function (o) { return opt(o.t.k, 'ICD-10 ' + o.t.icd, f.types.indexOf(o.ti) >= 0, function () { self.setF({ types: toggleIn((self.state.f || L.F0).types, o.ti) }, true); }, true); }),
+      { multi: true, searchable: true, clear: function () { self.setF({ types: [] }, true); } });
+    const fGender = mk('gender', 'Gender', f.gender === 'all' ? 'Semua Gender' : f.gender === 'P' ? 'Perempuan' : 'Laki-laki',
+      [['all', 'Semua Gender'], ['P', 'Perempuan'], ['L', 'Laki-laki']].map(function (g) { return opt(g[1], '', f.gender === g[0], function () { self.setF({ gender: g[0] }); }); }));
+    const fAge = mk('age', 'Kategori Usia', allA ? 'Semua Kategori Usia' : short(f.ages.map(function (k) { return L.AGE_CATS.filter(function (c) { return c.k === k; })[0].label; })),
+      L.AGE_CATS.map(function (c) { return opt(c.label, c.sub, f.ages.indexOf(c.k) >= 0, function () { self.setF({ ages: toggleIn((self.state.f || L.F0).ages, c.k) }, true); }, true); }),
+      { multi: true, clear: function () { self.setF({ ages: [] }, true); } });
+    const filters = [fPeriod, fProv, fCity, fFac, fType, fGender, fAge];
+    // Penanda filter aktif: dropdown yang berbeda dari default disorot, dan muncul sebagai chip yang bisa dihapus.
+    const F0 = L.F0;
+    const isSet = { period: JSON.stringify(f.sel) !== JSON.stringify(F0.sel), province: f.province !== 'all', city: f.city !== 'all', facility: f.facility !== 'all', type: !allT, gender: f.gender !== 'all', age: !allA };
+    const clearOf = {
+      period: function () { self.setF({ sel: F0.sel }); },
+      province: function () { self.setF({ province: 'all', city: 'all', facility: 'all' }); },
+      city: function () { self.setF({ city: 'all', facility: 'all' }); },
+      facility: function () { self.setF({ facility: 'all' }); },
+      type: function () { self.setF({ types: [] }); },
+      gender: function () { self.setF({ gender: 'all' }); },
+      age: function () { self.setF({ ages: [] }); }
+    };
+    filters.forEach(function (fd) {
+      const on = isSet[fd.key];
+      fd.bg = on ? '#EFFBFB' : '#FFFFFF';
+      fd.fw = on ? '600' : '400';
+      fd.fg = on ? '#0D6B67' : '#313336';
+      if (on) fd.border = '#16B3AC';
+      fd.isSet = on;
+      fd.padR = on ? '36px' : '0';
+      fd.remove = clearOf[fd.key];
+      fd.removeAria = 'Hapus filter ' + fd.label;
+    });
+
+    // KPI
+    const kpis = [
+      { key: 'total', title: 'Total Kasus Kanker', v: A.n, pv: PA ? PA.n : null },
+      { key: 'mikro', title: 'Total Kasus Diperiksa Mikroskopis', v: A.mikro, pv: PA ? PA.mikro : null },
+      { key: 'baru', title: 'Total Kasus Kanker Baru', v: A.baru, pv: PA ? PA.baru : null },
+      { key: 'baruMikro', title: 'Kasus Baru Diperiksa Mikroskopis', v: A.baru ? A.baruMikro / A.baru * 100 : null, pv: PA && PA.baru ? PA.baruMikro / PA.baru * 100 : null, pct: true, target: 80 },
+      { key: 'mati', title: 'Total Kematian (Mortality)', v: A.died, pv: PA ? PA.died : null, inverse: true }
+    ].map(function (k) {
+      let d = null;
+      if (k.pv !== null && k.v !== null) d = k.pct ? k.v - k.pv : (k.pv ? (k.v - k.pv) / k.pv * 100 : null);
+      const good = d === null ? true : k.inverse ? d <= 0 : d >= 0;
+      if (k.target !== undefined) {
+        const ok = k.v !== null && k.v >= k.target;
+        return {
+          title: k.title, value: k.v === null ? '—' : num(k.v, 1) + '%',
+          delta: k.v === null ? 'Data tidak tersedia' : ok ? 'Tercapai' : 'Belum Tercapai', note: 'Target ≥' + k.target + '%',
+          up: false, down: false, tOk: k.v !== null && ok, tBad: k.v !== null && !ok,
+          pillBg: k.v === null ? '#F1F2F3' : ok ? '#E0FAE0' : '#FDEDED', pillFg: k.v === null ? '#62686F' : ok ? '#1B561A' : '#D50B0B', pillBd: k.v === null ? '#CACCCF' : ok ? '#3CC14E' : '#F02D2D',
+          tip: 'Target ≥' + k.target + '%. Klik untuk melihat cara hitung.',
+          open: function () { self.setState({ calc: k.key, dd: null }); }
+        };
+      }
+      return {
+        note: 'dari periode sebelumnya', tOk: false, tBad: false,
+        title: k.title, value: k.v === null ? '—' : k.pct ? num(k.v, 1) + '%' : num(k.v),
+        delta: d === null ? '—' : num(Math.abs(d), 1) + (k.pct ? ' pp' : '%'),
+        up: d !== null && d > 0, down: d !== null && d < 0,
+        pillBg: d === null ? '#F1F2F3' : good ? '#E0FAE0' : '#FDEDED', pillFg: d === null ? '#62686F' : good ? '#1B561A' : '#D50B0B', pillBd: d === null ? '#CACCCF' : good ? '#3CC14E' : '#F02D2D',
+        tip: 'Periode sebelumnya (' + C.prevLabel + '): ' + (k.pv === null ? '—' : k.pct ? num(k.pv, 1) + '%' : num(k.pv)) + '. Klik untuk melihat cara hitung.',
+        open: function () { self.setState({ calc: k.key, dd: null }); }
+      };
+    });
+
+    // Tren & mortalitas
+    const months = [];
+    for (let m = C.P.s; m <= C.P.e; m++) months.push(m);
+    const mv = function (m, k) { if (m > L.DATA_END) return null; const o = A.month[m]; return o ? o[k] : 0; };
+    const labels = months.map(function (m) { return months.length > 12 ? U.ml(m) : U.MN[m % 12]; });
+    const trend = this.lineModel('tren', months, [
+      { name: 'Total Kasus Kanker', color: '#16B3AC', values: months.map(function (m) { return mv(m, 'n'); }), area: 'rgba(22, 179, 172, 0.10)' },
+      { name: 'Kasus Kanker Baru', color: '#1E81E8', values: months.map(function (m) { return mv(m, 'baru'); }), area: 'rgba(47, 128, 237, 0.08)' }
+    ], {
+      title: 'Tren Kasus Kanker', calc: 'tren', labels: labels,
+      tip: function (i) {
+        const m = months[i];
+        if (m > L.DATA_END) return { title: U.ml(m), rows: [{ label: 'Belum ada data', value: '—', color: '#CACCCF' }] };
+        const o = A.month[m] || { n: 0, baru: 0 };
+        return { title: U.ml(m), rows: [{ label: 'Total Kasus Kanker', value: num(o.n), color: '#16B3AC' }, { label: 'Kasus Kanker Baru', value: num(o.baru) + ' (' + U.pct(o.baru, o.n) + ')', color: '#1E81E8' }] };
+      }
+    });
+    const ihm = this.lineModel('ihm', months, [
+      { name: 'Total Pasien Dirawat', color: '#16B3AC', values: months.map(function (m) { return mv(m, 'inap'); }), area: 'rgba(22, 179, 172, 0.10)' },
+      { name: 'Kematian Akibat Kanker', color: '#F02D2D', values: months.map(function (m) { return mv(m, 'inapCa'); }), area: 'rgba(240, 45, 45, 0.08)' }
+    ], {
+      title: 'In-Hospital Cancer Mortality', calc: 'ihm', labels: labels, sub: 'Mortalitas periode ini ' + U.pct(A.inapCa, A.inap),
+      tip: function (i) {
+        const m = months[i];
+        if (m > L.DATA_END) return { title: U.ml(m), rows: [{ label: 'Belum ada data', value: '—', color: '#CACCCF' }] };
+        const o = A.month[m] || { inap: 0, inapCa: 0 };
+        return { title: U.ml(m), rows: [{ label: 'Total Pasien Dirawat', value: num(o.inap), color: '#16B3AC' }, { label: 'Kematian Akibat Kanker', value: num(o.inapCa) + ' (' + U.pct(o.inapCa, o.inap) + ')', color: '#F02D2D' }] };
+      }
+    });
+
+    // Panel
+    const panel = function (o) {
+      return Object.assign({
+        hasDonut: !!o.donut, hasBars: !!o.bars, hasStack: !!o.stack, hasPie: !!o.pie, hasFunnel: !!o.funnel, funnel: { stats: [], rows: [] },
+        donut: { segs: [], legend: [] }, bars: [], noBars: false, barCols: '', barAlign: 'left', barJustify: 'start', stack: { cols: [], stats: [], ticks: [], tip: { rows: [] } }, pie: { slices: [], legend: [] },
+        calc: function () { self.setState({ calc: o.key, dd: null }); }
+      }, o, { donut: o.donut || { segs: [], legend: [] }, bars: o.bars || [], noBars: !!o.bars && o.bars.length === 0 });
+    };
+    const sexPick = function (g) { return function () { self.setF({ gender: f.gender === g ? 'all' : g }); }; };
+    const typePick = function (r) { self.setF({ types: [r.ti] }); };
+    const typeList = L.TYPES.map(function (t, ti) { return { label: t.k, value: A.type[ti], ti: ti }; }).filter(function (x) { return x.label !== 'Lainnya' && x.value > 0; }).sort(function (a, b) { return b.value - a.value; }).slice(0, 10);
+    const deathList = L.TYPES.map(function (t, ti) { return { label: t.k, value: A.typeDiedCa[ti], ti: ti }; }).filter(function (x) { return x.label !== 'Lainnya' && x.value > 0; }).sort(function (a, b) { return b.value - a.value; }).slice(0, 10);
+    const ageList = L.AGE_BINS.map(function (b, k) { return { label: b[1], value: A.age[k] }; });
+
+    const pGender = panel({ key: 'sex', title: 'Distribusi Jenis Kelamin', donut: this.donut([
+      { label: 'Perempuan', value: A.sex.P, color: '#128F8A', pick: sexPick('P'), active: f.gender === 'P' },
+      { label: 'Laki-laki', value: A.sex.L, color: '#B8EDEA', pick: sexPick('L'), active: f.gender === 'L' }
+    ], A.n, 'Total Kasus Kanker') });
+    const pAge = panel({ key: 'age', title: 'Distribusi Kelompok Umur', bars: this.barsModel(ageList, function (r) { return U.pct(r.value, A.n); }, null, function (r) { return r.label + ' tahun: ' + num(r.value) + ' kasus'; }), barCols: '52px minmax(40px, 1fr) 60px', barAlign: 'right', barJustify: 'end' });
+    const pTop = panel({ key: 'top10', title: '10 Kasus Kanker Tertinggi', bars: this.barsModel(typeList, function (r) { return num(r.value); }, typePick, function (r) { return r.label + ': ' + U.pct(r.value, A.n) + ' dari total kasus'; }), barCols: 'minmax(84px, 120px) minmax(40px, 1fr) 64px', barAlign: 'left', barJustify: 'start' });
+    const pStage = panel({ key: 'stadium', title: 'Distribusi Stadium', donut: this.donut(L.STAGES.map(function (nm, k) { return { label: nm, value: A.stage[k], color: ['#CACCCF', '#B8EDEA', '#16B3AC', '#128F8A', '#EEBB04', '#F02D2D'][k] }; }), A.n, 'Total Kasus Kanker') });
+    const pMeta = panel({ key: 'meta', title: 'Distribusi Diagnosis Metastasis', donut: this.donut(L.META.map(function (nm, k) { return { label: nm, value: A.meta[k], color: ['#CACCCF', '#128F8A', '#F02D2D'][k] }; }), A.n, 'Total Kasus Kanker') });
+    // Satu panel: kasus sudah/belum ada tindakan, lalu rincian jenis tindakan dari kasus yang sudah ada tindakan.
+    const sudahPct = A.n ? A.treated / A.n * 100 : 0;
+    const txMax = Math.max.apply(null, [1].concat(A.tx));
+    const pTx = panel({ key: 'tindakanProp', title: 'Proporsi Kasus Kanker Berdasarkan Tindakan', funnel: {
+      stats: [
+        { label: 'Total Kasus Kanker', value: num(A.n), pct: '', hasDot: false, color: '' },
+        { label: 'Sudah ada tindakan', value: num(A.treated), pct: '(' + U.pct(A.treated, A.n) + ')', hasDot: true, color: '#128F8A' },
+        { label: 'Belum ada tindakan', value: num(A.n - A.treated), pct: '(' + U.pct(A.n - A.treated, A.n) + ')', hasDot: true, color: '#EEBB04' }
+      ],
+      sudahW: sudahPct.toFixed(2) + '%', belumW: (100 - sudahPct).toFixed(2) + '%',
+      sudahLabel: U.pct(A.treated, A.n), belumLabel: U.pct(A.n - A.treated, A.n),
+      head: 'Jenis tindakan pada ' + num(A.treated) + ' kasus yang sudah ada tindakan',
+      rows: L.TX.map(function (nm, k) { return { label: nm, value: num(A.tx[k]) + ' kasus', pct: U.pct(A.tx[k], A.treated), width: (A.tx[k] / txMax * 100).toFixed(1) + '%' }; }),
+      txTotal: num(A.txT),
+      note: 'Satu kasus dapat menerima lebih dari satu jenis tindakan, sehingga jumlah persentase lebih dari 100%.'
+    } });
+    const pLama = panel({ key: 'lama', title: 'Lama Berobat Pasien Kanker', donut: this.donut(L.DUR.map(function (nm, k) { return { label: nm, value: A.dur[k], color: ['#B8EDEA', '#16B3AC', '#128F8A', '#094845'][k] }; }), A.n, 'Total Kasus Kanker') });
+    const pHasil = panel({ key: 'hasil', title: 'Hasil Berobat Pasien Kanker Berdasarkan Lama Berobat', stack: this.stackModel(C) });
+    const pCause = panel({ key: 'penyebab', title: 'Penyebab Kematian Pasien Kanker', pie: this.pieModel(L.CAUSE.map(function (nm, k) { return { label: nm, value: A.cause[k], color: ['#B8EDEA', '#16B3AC', '#128F8A', '#094845'][k] }; }), A.died, 'Total Kematian Pasien Kanker') });
+    const pDeath = panel({ key: 'top10mati', title: '10 Kasus Kanker Penyebab Kematian Tertinggi', bars: this.barsModel(deathList, function (r) { return num(r.value); }, typePick, function (r) { return r.label + ': ' + U.pct(r.value, A.diedCa) + ' dari kematian akibat kanker'; }), barCols: 'minmax(84px, 120px) minmax(40px, 1fr) 64px', barAlign: 'left', barJustify: 'start' });
+
+    const COL3 = 'repeat(auto-fit, minmax(min(100%, 340px), 1fr))';
+    const COL2 = 'repeat(auto-fit, minmax(min(100%, 480px), 1fr))';
+    const B = function (o) { return Object.assign({ isHead: false, isEmpty: false, isKpis: false, isLine: false, isGeo: false, isGrid: false, title: '', kpis: [], line: { legend: [], ticks: [], cols: [], areas: [], paths: [], dots: [], tip: { rows: [] } }, geo: { seg: [], stats: [], bars: [], shapes: [], legend: [], tip: { rows: [] } }, panels: [], cols: COL2 }, o); };
+    const blocks = A.n === 0 ? [B({ isHead: true, title: 'Ringkasan Utama' }), B({ isKpis: true, kpis: kpis }), B({ isEmpty: true })] : [
+      B({ isHead: true, title: 'Ringkasan Utama' }),
+      B({ isKpis: true, kpis: kpis }),
+      B({ isLine: true, line: trend }),
+      B({ isGeo: true, geo: this.geoModel(C, 'kasus') }),
+      B({ isGrid: true, cols: COL3, panels: [pGender, pAge, pTop] }),
+      B({ isHead: true, title: 'Analisis Diagnosa Kanker' }),
+      B({ isGrid: true, panels: [pStage, pMeta] }),
+      B({ isHead: true, title: 'Mutu Pelayanan' }),
+      B({ isGrid: true, cols: 'minmax(0, 1fr)', panels: [pTx] }),
+      B({ isGeo: true, geo: this.geoModel(C, 'tind') }),
+      B({ isHead: true, title: 'Luaran Klinis' }),
+      B({ isGrid: true, panels: [pLama, pHasil] }),
+      B({ isGrid: true, panels: [pCause, pDeath] }),
+      B({ isLine: true, line: ihm })
+    ];
+
+    // Perhitungan
+    const defs = this.defs(C);
+    const calcScope = [C.persp === 'domisili' ? 'Domisili pasien' : 'Lokasi fasyankes', C.P.label,
+      f.city !== 'all' ? L.regName(f.city) : f.province !== 'all' ? f.province : 'Semua wilayah',
+      f.facility !== 'all' ? (L.facById[f.facility] || {}).name : '',
+      f.types.length ? f.types.map(function (k) { return L.TYPES[k].k; }).join(', ') : '',
+      f.gender !== 'all' ? (f.gender === 'P' ? 'Perempuan' : 'Laki-laki') : '',
+      f.ages.length ? f.ages.map(function (k) { return L.AGE_CATS.filter(function (c) { return c.k === k; })[0].label; }).join(', ') : ''
+    ].filter(function (x) { return x; }).join(' · ');
+    const sum = function (arr) { return arr.reduce(function (a, b) { return a + b; }, 0); };
+    const sumProv = Object.keys(A.prov).reduce(function (s2, p) { return s2 + A.prov[p].n; }, 0);
+    const sumMonth = Object.keys(A.month).reduce(function (s2, m) { return s2 + A.month[m].n; }, 0);
+    const checks = [
+      ['Σ stadium (6 kategori) = total kasus', sum(A.stage), '=', A.n],
+      ['Σ diagnosis metastasis = total kasus', sum(A.meta), '=', A.n],
+      ['Perempuan + laki-laki = total kasus', A.sex.P + A.sex.L, '=', A.n],
+      ['Σ kelompok umur = total kasus', sum(A.age), '=', A.n],
+      ['Σ jenis kanker = total kasus', sum(A.type), '=', A.n],
+      ['Σ kasus per provinsi (peta) = total kasus', sumProv, '=', A.n],
+      ['Σ kasus per bulan (tren) = total kasus', sumMonth, '=', A.n],
+      ['Σ lama berobat = total kasus', sum(A.dur), '=', A.n],
+      ['Lost to follow up + survive + dead = total kasus', sum(A.out), '=', A.n],
+      ['Dead (hasil berobat) = total kematian', A.out[2], '=', A.died],
+      ['Σ penyebab kematian = total kematian', sum(A.cause), '=', A.died],
+      ['Σ jenis tindakan = total tindakan', sum(A.tx), '=', A.txT],
+      ['Kasus ditindak ≤ total tindakan', A.treated, '≤', A.txT],
+      ['Kasus baru mikroskopis ≤ kasus baru', A.baruMikro, '≤', A.baru],
+      ['Kematian akibat kanker saat dirawat ≤ pasien dirawat', A.inapCa, '≤', A.inap]
+    ].map(function (c) {
+      const ok = c[2] === '=' ? c[1] === c[3] : c[1] <= c[3];
+      return { label: c[0], detail: num(c[1]) + ' ' + c[2] + ' ' + num(c[3]), status: ok ? 'Sesuai' : 'Tidak sesuai', pillBg: ok ? '#E0FAE0' : '#FDEDED', pillFg: ok ? '#1B561A' : '#D50B0B', iconBg: ok ? '#E0FAE0' : '#FDEDED', iconFg: ok ? '#1B561A' : '#D50B0B' };
+    });
+    const gen = [
+      { p: 'Rentang data', v: 'Jan 2024 – Okt 2026 (34 bulan)', d: 'Bulan ke-0 = Januari 2024. Bulan setelah Oktober 2026 belum berisi data.' },
+      { p: 'Jumlah kasus dibangkitkan', v: num(L.recs.length) + ' kasus', d: 'Satu baris = satu kasus kanker yang dilaporkan pada satu bulan.' },
+      { p: 'Volume per bulan', v: '1.000 × (1 + 1,1% × bulan) × (1 ± 5% musiman)', d: 'Tren naik pelan dengan variasi musiman sinusoidal.' },
+      { p: 'Domisili pasien', v: 'Proporsional penduduk provinsi', d: 'Bobot = jumlah penduduk (juta jiwa); kab/kota diberi bobot acak 0,5–2,0 dan kota × 1,4.' },
+      { p: 'Fasyankes pelapor', v: num(L.facilities.length) + ' fasyankes', d: '10 RS rujukan nasional + 1–4 fasyankes per kab/kota (' + num(L.nRegFac) + ' dari ' + num(L.nRegs) + ' kab/kota memiliki fasyankes pelapor).' },
+      { p: 'Pola rujukan', v: '60% lokal · 25% provinsi · 15% nasional', d: 'Lokal = fasyankes di kab/kota domisili; provinsi = RS di ibu kota provinsi; nasional = RS rujukan regional, 30% di antaranya ke RS Kanker Dharmais.' },
+      { p: 'Jenis kanker', v: 'Payudara 21 · Serviks 11 · Paru 10 · Kolorektal 9 · Hati 6 · Nasofaring 5 · Leukemia 5 · Limfoma 4,5 · Ovarium 4 · Prostat 3,5 · Tiroid 3,5 · Lainnya 17,5 (%)', d: 'Bobot pemilihan jenis kanker per kasus.' },
+      { p: 'Jenis kelamin', v: 'Mengikuti jenis kanker', d: 'Payudara 98,5% perempuan; serviks dan ovarium 100% perempuan; prostat 100% laki-laki; paru dan hati 70% laki-laki.' },
+      { p: 'Umur', v: 'Normal (rerata ± SD) per jenis kanker', d: 'Contoh: payudara 50 ± 11, paru 60 ± 10, leukemia 24 ± 18, prostat 67 ± 7; dibatasi 1–94 tahun.' },
+      { p: 'Kasus baru', v: '27% dari kasus', d: 'Kasus baru selalu masuk kelompok lama berobat 0–1 tahun.' },
+      { p: 'Diagnosis mikroskopis', v: 'Kasus baru 45–92% per jenis; kasus lama −20 pp', d: 'Contoh kasus baru: payudara 90%, paru 62%, hati 45%.' },
+      { p: 'Stadium', v: 'Unknown 7 · 0 4 · 1 15 · 2 27 · 3 27 · 4 20 (%)', d: 'Paru, hati, nasofaring, ovarium lebih lanjut (stadium 4 33%); tiroid lebih awal; leukemia/limfoma 55% Unknown.' },
+      { p: 'Metastasis', v: 'Stadium 4 → 90% metastasis', d: 'Stadium 0–3 → non-metastasis; stadium Unknown → 70% Unknown, 15% metastasis, 15% non-metastasis.' },
+      { p: 'Tindakan', v: '70% kasus lama · 55% kasus baru · 45% stadium Unknown', d: 'Operasi angkat tumor 72% (stadium 0–2) s.d. 18% (stadium 4); sistemik 45–95%; radioterapi per jenis (serviks 72%, nasofaring 85%); paliatif 60% pada stadium 4.' },
+      { p: 'Lama berobat (kasus lama)', v: '0–1 th 20 · 1–3 th 36 · 3–5 th 24 · >5 th 20 (%)', d: 'Kasus baru selalu 0–1 tahun.' },
+      { p: 'Kematian', v: 'Per stadium: Unknown 5 · 0 0,6 · 1 0,8 · 2 2 · 3 5 · 4 13 (%)', d: 'Dikali faktor jenis kanker: paru × 1,7, hati × 1,8, tiroid × 0,3.' },
+      { p: 'Penyebab kematian', v: 'Langsung 12 · Antara 21 · Dasar 47 · Bukan kanker 20 (%)', d: 'Langsung, antara, dan dasar dihitung sebagai kematian akibat kanker.' },
+      { p: 'Rawat inap', v: '78% pasien meninggal · 60% stadium 4 · 38% lainnya', d: 'Penyebut In-Hospital Cancer Mortality.' },
+      { p: 'Lost to follow up', v: '14% + 5 pp per kelompok lama berobat', d: 'Dihitung dari pasien yang masih hidup.' },
+      { p: 'Pembangkit acak', v: 'Deterministik (hash sinus)', d: 'Angka sama setiap prototipe dibuka; tidak ada data pasien asli.' }
+    ];
+    const cdAll = defs.filter(function (d) { return d.key === st.calc; })[0];
+    const cd = cdAll || { group: '', title: '', def: '', formula: '', rows: [], result: '' };
+
+    return {
+      ready: true, notReady: false, loadText: '', foot: foot, isDash: tab === 'dash', isCalc: tab === 'calc',
+      stickyOn: !!st.fSticky, compactOn: !!st.fSticky && !st.fFloat, floatOn: !!st.fSticky && !!st.fFloat,
+      openFloat: function () { self.setState({ fFloat: true }); },
+      closeFloat: function () { self.setState({ fFloat: false, dd: null, q: '' }); },
+      chips: [{ label: 'Periode', value: C.P.label, title: 'Periode: ' + C.P.label, isPeriod: true, hasX: false, padR: '11px', bg: '#FFFFFF', bd: '#CACCCF', fg: '#313336', clear: noop }]
+        .concat(filters.filter(function (fd) { return fd.key !== 'period' && fd.isSet; }).map(function (fd) { return { label: fd.label, value: fd.display, title: fd.label + ': ' + fd.display, isPeriod: false, hasX: true, padR: '7px', bg: '#E1FBFA', bd: '#16B3AC', fg: '#16B3AC', clear: fd.remove }; }))
+        .concat(filters.filter(function (fd) { return fd.key !== 'period' && !fd.isSet; }).map(function (fd) { return { label: fd.label, value: fd.display, title: fd.label + ': ' + fd.display + ' (belum difilter)', isPeriod: false, hasX: false, padR: '11px', bg: '#F1F2F3', bd: '#E4E5E7', fg: '#969BA2', clear: noop }; })),
+      activeCount: String(filters.filter(function (fd) { return fd.key !== 'period' && fd.isSet; }).length),
+      activeTitle: filters.some(function (fd) { return fd.key !== 'period' && fd.isSet; }) ? 'Jumlah filter aktif' : 'Belum ada filter yang diterapkan',
+      badgeBg: filters.some(function (fd) { return fd.key !== 'period' && fd.isSet; }) ? '#16B3AC' : '#F1F2F3',
+      badgeBd: filters.some(function (fd) { return fd.key !== 'period' && fd.isSet; }) ? '#16B3AC' : '#E4E5E7',
+      badgeFg: filters.some(function (fd) { return fd.key !== 'period' && fd.isSet; }) ? '#FFFFFF' : '#969BA2',
+      chipTitle: filters.map(function (fd) { return fd.label + ': ' + fd.display; }).join(' · ') + ' · Klik untuk mengubah filter',
+      summaryCount: num(A.n) + ' kasus',
+      persps: persps, filters: filters, ddOpen: !!dd, closeDd: closeDd,
+      q: st.q || '', onQ: onQ,
+      facInfo: num(A.facN) + ' Fasyankes',
+      reset: function () { self.setState({ f: Object.assign({}, L.F0, { types: [], ages: [] }), geo: {}, hov: {}, dd: null, q: '' }); },
+      blocks: blocks, gen: gen, defs: defs, checks: checks, calcScope: calcScope,
+      hasCalc: !!cdAll, cd: cd,
+      faqs: [
+        { q: 'Bagaimana Cara Membaca Dashboard?', a: 'Pilih perspektif data (lokasi fasyankes atau domisili pasien), lalu atur filter. Semua kartu dan grafik langsung dihitung ulang. Klik ikon informasi di setiap grafik untuk melihat definisi, rumus, dan cara hitungnya.' },
+        { q: 'Data yang Dicari Tidak Tersedia, Bagaimana Cara Mengajukan Permintaan Data?', a: 'Ajukan permintaan melalui menu Request Data di bagian bawah halaman dengan menyebutkan variabel, periode, dan wilayah yang dibutuhkan.' },
+        { q: 'Dari Mana Data yang Tersedia Bersumber?', a: 'Data berasal dari laporan kasus kanker yang dikirim fasyankes ke SATUSEHAT. Selama dashboard belum terhubung, angka yang tampil adalah data simulasi.' }
+      ].map(function (f, i) { const open = st.faq === i; return { q: f.q, a: f.a, open: open, closed: !open, toggle: function () { self.setState({ faq: open ? null : i }); } }; }),
+      closeCalc: function () { self.setState({ calc: null }); },
+      goCalc: function () { self.setState({ calc: null, tab: 'calc', dd: null }); }
+    };
+  }
+}
+</script>
+</body>
+</html>

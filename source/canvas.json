@@ -1,0 +1,62 @@
+{
+  "v": 3,
+  "createdOnFiles": {
+    "v": 1,
+    "at": "2026-11-02T01:45:00Z"
+  },
+  "title": "Dashboard Registry Kanker",
+  "launch": {
+    "view": "canvas"
+  },
+  "pages": [],
+  "boards": {
+    "Main.dc.html": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 7400,
+      "title": "Dashboard Kanker (interaktif)",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "Perhitungan.dc.html": {
+      "x": 1520,
+      "y": 0,
+      "w": 1440,
+      "h": 6600,
+      "title": "Perhitungan Data Dummy",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "AlurPrototipe.dc.html": {
+      "x": 3040,
+      "y": 0,
+      "w": 1760,
+      "h": 1120,
+      "title": "Alur Prototipe"
+    }
+  },
+  "order": [
+    "Main.dc.html",
+    "Perhitungan.dc.html",
+    "AlurPrototipe.dc.html"
+  ],
+  "notes": {
+    "title": {
+      "kind": "title1",
+      "x": 0,
+      "y": -260,
+      "maxW": 4800,
+      "text": "Dashboard Registry Kanker \u00b7 SATUSEHAT (data simulasi)"
+    }
+  },
+  "designSystems": [
+    {
+      "title": "SATUSEHAT Registry Stroke",
+      "namespace": "satusehat",
+      "artifact": "https://claude.ai/artifact/SZVbNuebvzhjZDdxuQpesG",
+      "version": "1793511157-4ab0",
+      "copiedAt": "2026-11-02T01:45:00Z"
+    }
+  ]
+}
